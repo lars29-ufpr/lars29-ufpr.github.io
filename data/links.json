@@ -14,9 +14,9 @@
     "youtubeDmat": "https://www.youtube.com/@dmatufpr",
     "dmat": "https://mat.ufpr.br/departamento/index.html",
     "ufpr": "https://ufpr.br/",
-    "lattes": "[INSERIR_URL_LATTES]",
-    "orcid": "[INSERIR_URL_ORCID]",
-    "scholar": "[INSERIR_URL_SCHOLAR]",
+    "lattes": "http://lattes.cnpq.br/1102016059701977",
+    "orcid": "https://orcid.org/0009-0004-7421-4367",
+    "scholar": "https://scholar.google.com/citations?user=lyPXNiAAAAAJ",
     "linkedin": "[OPCIONAL]",
     "researchgate": "[OPCIONAL]"
   },
@@ -64,16 +64,16 @@
     {
       "id": "lattes",
       "labelKey": "links.lattes",
-      "value": "CNPq · Lattes",
-      "url": "[INSERIR_URL_LATTES]",
+      "value": "lattes.cnpq.br/1102016059701977",
+      "url": "http://lattes.cnpq.br/1102016059701977",
       "icon": "file",
       "external": true
     },
     {
       "id": "orcid",
       "labelKey": "links.orcid",
-      "value": "ORCID iD",
-      "url": "[INSERIR_URL_ORCID]",
+      "value": "0009-0004-7421-4367",
+      "url": "https://orcid.org/0009-0004-7421-4367",
       "icon": "orcid",
       "external": true
     },
@@ -81,7 +81,7 @@
       "id": "scholar",
       "labelKey": "links.scholar",
       "value": "Google Scholar",
-      "url": "[INSERIR_URL_SCHOLAR]",
+      "url": "https://scholar.google.com/citations?user=lyPXNiAAAAAJ",
       "icon": "graduation",
       "external": true
     },

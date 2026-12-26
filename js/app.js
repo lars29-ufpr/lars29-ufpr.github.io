@@ -339,7 +339,7 @@ function renderContactAndFooterLinks() {
     .join('');
 
   if (footerIcons) {
-    const activeFooterItems = items.filter((it) => isConfiguredUrl(it.url)).slice(0, 6);
+    const activeFooterItems = items.filter((it) => isConfiguredUrl(it.url));
     footerIcons.innerHTML = activeFooterItems
       .map((it) => {
         const label = i18n.t(it.labelKey);
