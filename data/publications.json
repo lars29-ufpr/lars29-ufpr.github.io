@@ -68,6 +68,20 @@
       "bibtex": "@book{RibeiroDeSantana2026FluxoBiomatematica,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {Fluxo de Trabalho Cient{\\'i}fico com Biomatem{\\'a}tica},\n  note   = {Em desenvolvimento -- integrando dfieldX, pplaneX, dplane e FlexPDE},\n  year   = {2026}\n}"
     },
     {
+      "id": "rpm-2016-pilato-pombos",
+      "type": "article",
+      "year": 2016,
+      "date": "2016",
+      "statusKey": "pubs.status.published",
+      "venue": "Revista do Professor de Matemática",
+      "details": "Vol. 34, No. 91 · ISSN 0102-4981 · São Paulo",
+      "title": "É melhor dois pombos numa gaiola do que um voando sozinho",
+      "authors": "Déborah Pilato, Luiz Antonio Ribeiro de Santana",
+      "doi": "",
+      "url": "",
+      "bibtex": "@article{PilatoSantana2016,\n  author  = {Pilato, D{\\'e}borah and Santana, Luiz Antonio Ribeiro de},\n  title   = {{\\'E} melhor dois pombos numa gaiola do que um voando sozinho},\n  journal = {Revista do Professor de Matem{\\'a}tica},\n  year    = {2016},\n  volume  = {34},\n  number  = {91},\n  issn    = {0102-4981},\n  address = {S{\\~a}o Paulo}\n}"
+    },
+    {
       "id": "cnmac-2014-leonel-predador-presa",
       "type": "article",
       "year": 2014,
