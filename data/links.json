@@ -1,0 +1,107 @@
+{
+  "email": "lars@ufpr.br",
+  "location": "Campus Centro Politécnico, Curitiba - PR, Brasil",
+  "analytics": {
+    "provider": "goatcounter",
+    "goatcounterSite": "lars29-ufpr",
+    "enabled": true,
+    "note": "Crie sua conta gratuita em goatcounter.com com o subdomínio acima (ou altere goatcounterSite) e ative Settings -> Allow adding visitor counts on your website."
+  },
+  "primary": {
+    "suiteEdo": "https://lars29-ufpr.github.io/suite-edo/",
+    "linksDmat": "https://lars29-ufpr.github.io/links-dmat/",
+    "github": "https://github.com/lars29-ufpr",
+    "youtubeDmat": "https://www.youtube.com/@dmatufpr",
+    "dmat": "https://mat.ufpr.br/departamento/index.html",
+    "ufpr": "https://ufpr.br/",
+    "lattes": "[INSERIR_URL_LATTES]",
+    "orcid": "[INSERIR_URL_ORCID]",
+    "scholar": "[INSERIR_URL_SCHOLAR]",
+    "linkedin": "[OPCIONAL]",
+    "researchgate": "[OPCIONAL]"
+  },
+  "contactItems": [
+    {
+      "id": "email",
+      "labelKey": "links.email",
+      "value": "lars@ufpr.br",
+      "url": "mailto:lars@ufpr.br",
+      "icon": "mail",
+      "external": false
+    },
+    {
+      "id": "suiteEdo",
+      "labelKey": "links.suiteEdo",
+      "value": "lars29-ufpr.github.io/suite-edo",
+      "url": "https://lars29-ufpr.github.io/suite-edo/",
+      "icon": "compass",
+      "external": true
+    },
+    {
+      "id": "linksDmat",
+      "labelKey": "links.linksDmat",
+      "value": "lars29-ufpr.github.io/links-dmat",
+      "url": "https://lars29-ufpr.github.io/links-dmat/",
+      "icon": "link",
+      "external": true
+    },
+    {
+      "id": "github",
+      "labelKey": "links.github",
+      "value": "github.com/lars29-ufpr",
+      "url": "https://github.com/lars29-ufpr",
+      "icon": "github",
+      "external": true
+    },
+    {
+      "id": "youtubeDmat",
+      "labelKey": "links.youtubeDmat",
+      "value": "youtube.com/@dmatufpr",
+      "url": "https://www.youtube.com/@dmatufpr",
+      "icon": "youtube",
+      "external": true
+    },
+    {
+      "id": "lattes",
+      "labelKey": "links.lattes",
+      "value": "CNPq · Lattes",
+      "url": "[INSERIR_URL_LATTES]",
+      "icon": "file",
+      "external": true
+    },
+    {
+      "id": "orcid",
+      "labelKey": "links.orcid",
+      "value": "ORCID iD",
+      "url": "[INSERIR_URL_ORCID]",
+      "icon": "orcid",
+      "external": true
+    },
+    {
+      "id": "scholar",
+      "labelKey": "links.scholar",
+      "value": "Google Scholar",
+      "url": "[INSERIR_URL_SCHOLAR]",
+      "icon": "graduation",
+      "external": true
+    },
+    {
+      "id": "linkedin",
+      "labelKey": "links.linkedin",
+      "value": "LinkedIn",
+      "url": "[OPCIONAL]",
+      "icon": "linkedin",
+      "external": true,
+      "optional": true
+    },
+    {
+      "id": "researchgate",
+      "labelKey": "links.researchgate",
+      "value": "ResearchGate",
+      "url": "[OPCIONAL]",
+      "icon": "globe",
+      "external": true,
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "portal": {
+    "id": "suite-edo",
+    "name": "Suíte EDO",
+    "url": "https://lars29-ufpr.github.io/suite-edo/",
+    "repo": "https://github.com/lars29-ufpr/suite-edo",
+    "icon": "assets/suite-edo-icon.png"
+  },
+  "projects": [
+    {
+      "id": "dfieldX",
+      "name": "dfieldX",
+      "version": "v2.0 Web · Java 21",
+      "icon": "assets/dfieldx-icon.png",
+      "iconType": "image",
+      "accent": "cyan",
+      "status": "live",
+      "tags": ["1st-Order ODE", "Dormand-Prince 5(4)", "JavaFX 21", "Web PWA", "11 i18n"],
+      "webUrl": "https://lars29-ufpr.github.io/dfieldX/",
+      "repoUrl": "https://github.com/lars29-ufpr/dfieldX",
+      "descKey": "software.dfieldX.desc",
+      "roleKey": "software.dfieldX.role"
+    },
+    {
+      "id": "pplaneX",
+      "name": "pplaneX",
+      "version": "v2.0 Web · Java 21",
+      "icon": "assets/pplanex-icon.png",
+      "iconType": "image",
+      "accent": "cyan",
+      "status": "live",
+      "tags": ["2D Phase Plane", "Nullclines", "Separatrices", "JavaFX 21", "Web PWA"],
+      "webUrl": "https://lars29-ufpr.github.io/pplaneX-web/",
+      "repoUrl": "https://github.com/lars29-ufpr/pplaneX-web",
+      "legacyRepoUrl": "https://github.com/lars29-ufpr/pplane-java",
+      "descKey": "software.pplaneX.desc",
+      "roleKey": "software.pplaneX.role"
+    },
+    {
+      "id": "dplane",
+      "name": "dplane",
+      "version": "v3.0 Web",
+      "icon": "assets/dplane-icon.png",
+      "iconType": "image",
+      "accent": "gold",
+      "status": "live",
+      "tags": ["Discrete Maps", "Cobweb & Bifurcations", "Chaos", "Complex Fractals"],
+      "webUrl": "https://lars29-ufpr.github.io/dplane/",
+      "repoUrl": "https://github.com/lars29-ufpr/dplane",
+      "descKey": "software.dplane.desc",
+      "roleKey": "software.dplane.role"
+    },
+    {
+      "id": "retrat",
+      "name": "Retrat",
+      "version": "Web · 12 i18n",
+      "icon": "poincare",
+      "iconType": "svg",
+      "accent": "cyan",
+      "status": "live",
+      "tags": ["Poincaré Disc", "Polynomial Systems", "Infinity Equilibria", "12 i18n"],
+      "webUrl": "https://lars29-ufpr.github.io/retrat/",
+      "repoUrl": "https://github.com/lars29-ufpr/retrat",
+      "descKey": "software.retrat.desc",
+      "roleKey": "software.retrat.role"
+    },
+    {
+      "id": "palantir",
+      "name": "Palantir Dynamica",
+      "version": "3D / nD Lab",
+      "icon": "attractor",
+      "iconType": "svg",
+      "accent": "gold",
+      "status": "development",
+      "tags": ["3D Attractors", "Nonlinear Chaos", "Multidimensional ODEs", "WebGL"],
+      "webUrl": "[INSERIR_URL_PALANTIR]",
+      "repoUrl": "[INSERIR_REPO_PALANTIR]",
+      "descKey": "software.palantir.desc",
+      "roleKey": "software.palantir.role"
+    }
+  ]
+}

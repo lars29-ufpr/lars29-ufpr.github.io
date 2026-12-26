@@ -1,0 +1,71 @@
+{
+  "publications": [
+    {
+      "id": "codee-2026-dfieldx-pplanex",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-12",
+      "dateLabelKey": "pubs.date.dec2026",
+      "statusKey": "pubs.status.published",
+      "venue": "CODEE Journal",
+      "details": "Vol. 20, Iss. 1, Article 6",
+      "title": "dfieldX and pplaneX: Modern Open-Source Java Tools for Direction Fields and Phase Plane Analysis in ODE Education",
+      "authors": "Luiz Antonio Ribeiro de Santana",
+      "doi": "10.5642/codee.tijl7487",
+      "url": "https://scholarship.claremont.edu/codee/vol20/iss1/6/",
+      "doiUrl": "https://doi.org/10.5642/codee.tijl7487",
+      "summaryKey": "pubs.codee.summary",
+      "bibtex": "@article{RibeiroDeSantana2026dfieldXpplaneX,\n  author  = {Ribeiro de Santana, Luiz Antonio},\n  title   = {dfieldX and pplaneX: Modern Open-Source Java Tools for Direction Fields and Phase Plane Analysis in ODE Education},\n  journal = {CODEE Journal},\n  year    = {2026},\n  volume  = {20},\n  number  = {1},\n  pages   = {Article 6},\n  doi     = {10.5642/codee.tijl7487},\n  url     = {https://scholarship.claremont.edu/codee/vol20/iss1/6/}\n}"
+    },
+    {
+      "id": "rmu-2026-lockwood-chebyshev",
+      "type": "submission",
+      "year": 2026,
+      "date": "2026-09",
+      "dateLabelKey": "pubs.date.sep2026",
+      "statusKey": "pubs.status.submitted",
+      "venue": "Revista Matemática Universitária (RMU)",
+      "details": "",
+      "title": "Da identidade de Lockwood aos polinômios de Chebyshev",
+      "authors": "Luiz Antonio Ribeiro de Santana, Juliana Ruz",
+      "doi": "",
+      "url": "",
+      "summaryKey": "pubs.rmu.summary",
+      "bibtex": "@unpublished{RibeiroDeSantanaRuz2026Lockwood,\n  author = {Ribeiro de Santana, Luiz Antonio and Ruz, Juliana},\n  title  = {Da identidade de Lockwood aos polin{\\^o}mios de Chebyshev},\n  note   = {Submetido {\\`a} Revista Matem{\\'a}tica Universit{\\'a}ria (RMU)},\n  month  = sep,\n  year   = {2026}\n}"
+    },
+    {
+      "id": "cqd-2026-submission",
+      "type": "submission",
+      "year": 2026,
+      "date": "2026-12",
+      "dateLabelKey": "pubs.date.dec2026",
+      "statusKey": "pubs.status.submitted",
+      "venue": "C.Q.D. — Revista Eletrônica Paulista de Matemática",
+      "details": "",
+      "title": "",
+      "titleFallbackKey": "pubs.cqd.placeholderTitle",
+      "authors": "Luiz Antonio Ribeiro de Santana",
+      "doi": "",
+      "url": "",
+      "editableNoteKey": "pubs.cqd.summary",
+      "summaryKey": "pubs.cqd.summary",
+      "bibtex": "@unpublished{RibeiroDeSantana2026CQD,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {[Inserir t{\\'i}tulo definitivo do artigo]},\n  note   = {Submetido {\\`a} C.Q.D. -- Revista Eletr{\\^o}nica Paulista de Matem{\\'a}tica},\n  month  = dec,\n  year   = {2026}\n}"
+    },
+    {
+      "id": "book-fluxo-biomatematica",
+      "type": "book",
+      "year": 2026,
+      "date": "2026-12",
+      "dateLabelKey": "pubs.date.inProgress",
+      "statusKey": "pubs.status.inProgress",
+      "venue": "Livro em Desenvolvimento · Book in Progress",
+      "details": "dfieldX · pplaneX · dplane · FlexPDE",
+      "title": "Fluxo de Trabalho Científico com Biomatemática",
+      "authors": "Luiz Antonio Ribeiro de Santana",
+      "doi": "",
+      "url": "",
+      "summaryKey": "book.desc",
+      "bibtex": "@book{RibeiroDeSantana2026FluxoBiomatematica,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {Fluxo de Trabalho Cient{\\'i}fico com Biomatem{\\'a}tica},\n  note   = {Em desenvolvimento -- integrando dfieldX, pplaneX, dplane e FlexPDE},\n  year   = {2026}\n}"
+    }
+  ]
+}
