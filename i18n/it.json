@@ -108,9 +108,9 @@
   "about.t2.period": "Docenza Precedente · Unemat",
   "about.t2.title": "Università Statale del Mato Grosso (Unemat)",
   "about.t2.desc": "Esperienza docente nell'università pubblica per la formazione matematica universitaria.",
-  "about.t3.period": "Attuale · UFPR / DMAT",
-  "about.t3.title": "Università Federale del Paraná (UFPR)",
-  "about.t3.desc": "Professore Associato (Classe C, Livello 004) presso il DMAT in didattica, PROFMAT, estensione e ricerca.",
+  "about.t3.period": "Docenza Precedente · UESC",
+  "about.t3.title": "Università Statale di Santa Cruz (UESC)",
+  "about.t3.desc": "Docente presso l'università statale di Bahia, impegnato in didattica, ricerca e formazione matematica.",
   "about.independentNote": "Nota infrastrutturale: questa pagina personale è mantenuta indipendentemente dai server istituzionali dell'UFPR per garantire continuità di servizio.",
   "contact.eyebrow": "Contatti e Profili",
   "contact.title": "Contatti e Link Accademici",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "Pubblicazione accademica",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Vedi profilo completo su Google Scholar",
-  "footer.visitsUnavailable": "Contatore non disponibile (blocco o offline)"
+  "footer.visitsUnavailable": "Contatore non disponibile (blocco o offline)",
+  "about.t4.period": "Attuale · UFPR / DMAT",
+  "about.t4.title": "Università Federale del Paraná (UFPR)",
+  "about.t4.desc": "Professore Associato (Classe C, Livello 004) presso il DMAT in didattica, PROFMAT, estensione e ricerca."
 }

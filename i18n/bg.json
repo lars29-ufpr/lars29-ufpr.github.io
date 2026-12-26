@@ -108,9 +108,9 @@
   "about.t2.period": "Предишна позиция · Unemat",
   "about.t2.title": "Държавен университет на Мато Гросо (Unemat)",
   "about.t2.desc": "Преподавателска дейност в общественото висше образование.",
-  "about.t3.period": "Настояща · UFPR / DMAT",
-  "about.t3.title": "Федерален университет на Парана (UFPR)",
-  "about.t3.desc": "Доцент в DMAT с дейност в бакалавърско обучение, PROFMAT, проекти и изследвания.",
+  "about.t3.period": "Предишна позиция · UESC",
+  "about.t3.title": "Държавен университет на Санта Крус (UESC)",
+  "about.t3.desc": "Преподавателска и изследователска дейност по математика в държавния университет в Баия.",
   "about.independentNote": "Бележка за инфраструктурата: тази лична страница се поддържа независимо от сървърите на UFPR за непрекъсната достъпност.",
   "contact.eyebrow": "Контакти и профили",
   "contact.title": "Контакти и академични връзки",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "Академичен труд",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Виж пълния профил в Google Scholar",
-  "footer.visitsUnavailable": "Броячът не е наличен (блокер или офлайн)"
+  "footer.visitsUnavailable": "Броячът не е наличен (блокер или офлайн)",
+  "about.t4.period": "Настояща · UFPR / DMAT",
+  "about.t4.title": "Федерален университет на Парана (UFPR)",
+  "about.t4.desc": "Доцент в DMAT с дейност в бакалавърско обучение, PROFMAT, проекти и изследвания."
 }

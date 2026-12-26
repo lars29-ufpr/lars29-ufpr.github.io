@@ -108,9 +108,9 @@
   "about.t2.period": "Frühere Professur · Unemat",
   "about.t2.title": "Staatliche Universität Mato Grosso (Unemat)",
   "about.t2.desc": "Lehrtätigkeit an einer öffentlichen Hochschule im Bereich Mathematikausbildung.",
-  "about.t3.period": "Aktuell · UFPR / DMAT",
-  "about.t3.title": "Bundesuniversität Paraná (UFPR)",
-  "about.t3.desc": "Associate Professor (Klasse C, Stufe 004) am DMAT in Lehre, PROFMAT, Outreach und Forschung.",
+  "about.t3.period": "Frühere Professur · UESC",
+  "about.t3.title": "Staatliche Universität Santa Cruz (UESC)",
+  "about.t3.desc": "Lehrtätigkeit und Forschung an der staatlichen Universität in Bahia im Bereich Mathematik.",
   "about.independentNote": "Infrastrukturhinweis: Diese persönliche Website wird unabhängig von den Servern der UFPR betrieben, um hohe Verfügbarkeit sicherzustellen.",
   "contact.eyebrow": "Kontakt & Profile",
   "contact.title": "Kontakt & Akademische Links",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "Wissenschaftliche Arbeit",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Vollständiges Google-Scholar-Profil ansehen",
-  "footer.visitsUnavailable": "Zähler nicht verfügbar (Blocker oder offline)"
+  "footer.visitsUnavailable": "Zähler nicht verfügbar (Blocker oder offline)",
+  "about.t4.period": "Aktuell · UFPR / DMAT",
+  "about.t4.title": "Bundesuniversität Paraná (UFPR)",
+  "about.t4.desc": "Associate Professor (Klasse C, Stufe 004) am DMAT in Lehre, PROFMAT, Outreach und Forschung."
 }

@@ -108,9 +108,9 @@
   "about.t2.period": "Docència Anterior · Unemat",
   "about.t2.title": "Universitat de l'Estat de Mato Grosso (Unemat)",
   "about.t2.desc": "Activitat docent en l'ensenyament superior públic, contribuint a la formació matemàtica.",
-  "about.t3.period": "Actual · UFPR / DMAT",
-  "about.t3.title": "Universitat Federal de Paraná (UFPR)",
-  "about.t3.desc": "Professor Associat (Classe C, Nivell 004) al DMAT, actiu en grau, PROFMAT, extensió i recerca.",
+  "about.t3.period": "Docència Anterior · UESC",
+  "about.t3.title": "Universitat Estatal de Santa Cruz (UESC)",
+  "about.t3.desc": "Professor a la universitat estatal de Bahia, dedicat a la docència, recerca i formació matemàtica.",
   "about.independentNote": "Nota d'infraestructura: aquesta pàgina personal es manté de manera independent dels servidors institucionals de la UFPR per garantir disponibilitat contínua.",
   "contact.eyebrow": "Contacte i Perfils",
   "contact.title": "Contacte i Enllaços Acadèmics",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "Treball acadèmic",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Veure el perfil complet a Google Scholar",
-  "footer.visitsUnavailable": "Comptador no disponible (bloquejador o fora de línia)"
+  "footer.visitsUnavailable": "Comptador no disponible (bloquejador o fora de línia)",
+  "about.t4.period": "Actual · UFPR / DMAT",
+  "about.t4.title": "Universitat Federal de Paraná (UFPR)",
+  "about.t4.desc": "Professor Associat (Classe C, Nivell 004) al DMAT, actiu en grau, PROFMAT, extensió i recerca."
 }

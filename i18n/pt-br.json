@@ -108,9 +108,9 @@
   "about.t2.period": "Docência Anterior · Unemat",
   "about.t2.title": "Universidade do Estado de Mato Grosso (Unemat)",
   "about.t2.desc": "Atuação como docente no ensino superior público, contribuindo para a formação matemática e projetos acadêmicos.",
-  "about.t3.period": "Atual · UFPR / DMAT",
-  "about.t3.title": "Universidade Federal do Paraná (UFPR)",
-  "about.t3.desc": "Professor Associado (Classe C, Nível 004) no Departamento de Matemática (DMAT), atuando em graduação, PROFMAT, extensão e pesquisa.",
+  "about.t3.period": "Docência Anterior · UESC",
+  "about.t3.title": "Universidade Estadual de Santa Cruz (UESC)",
+  "about.t3.desc": "Atuação como professor na universidade estadual da Bahia, em ensino, pesquisa e formação matemática.",
   "about.independentNote": "Nota de infraestrutura: esta página pessoal é mantida de forma independente dos servidores institucionais da UFPR para garantir disponibilidade contínua e rápida atualização.",
   "contact.eyebrow": "Contato & Perfis",
   "contact.title": "Contato & Links Acadêmicos",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "Trabalho acadêmico",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Ver perfil completo no Google Scholar",
-  "footer.visitsUnavailable": "Contador indisponível (bloqueador ou offline)"
+  "footer.visitsUnavailable": "Contador indisponível (bloqueador ou offline)",
+  "about.t4.period": "Atual · UFPR / DMAT",
+  "about.t4.title": "Universidade Federal do Paraná (UFPR)",
+  "about.t4.desc": "Professor Associado (Classe C, Nível 004) no Departamento de Matemática (DMAT), atuando em graduação, PROFMAT, extensão e pesquisa."
 }

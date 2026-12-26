@@ -108,9 +108,9 @@
   "about.t2.period": "前職 · Unemat",
   "about.t2.title": "マトグロッソ州立大学 (Unemat)",
   "about.t2.desc": "公立大学教員として数学教育と学術プロジェクトに従事。",
-  "about.t3.period": "現職 · UFPR / DMAT",
-  "about.t3.title": "パラナ連邦大学 (UFPR)",
-  "about.t3.desc": "数学科（DMAT）准教授として学部・PROFMAT・社会連携・研究を担当。",
+  "about.t3.period": "前職 · UESC",
+  "about.t3.title": "サンタクルス州立大学 (UESC)",
+  "about.t3.desc": "バイーア州立大学にて数学教育・研究・人材育成に従事。",
   "about.independentNote": "インフラ注記：本個人ページは継続的な可用性と迅速な更新のため、UFPR 学内サーバーとは独立して運用されています。",
   "contact.eyebrow": "連絡先・リンク",
   "contact.title": "連絡先・学術リンク",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "学術論文・著作",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "Google Scholar の全プロフィールを見る",
-  "footer.visitsUnavailable": "カウンターを利用できません（ブロッカーまたはオフライン）"
+  "footer.visitsUnavailable": "カウンターを利用できません（ブロッカーまたはオフライン）",
+  "about.t4.period": "現職 · UFPR / DMAT",
+  "about.t4.title": "パラナ連邦大学 (UFPR)",
+  "about.t4.desc": "数学科（DMAT）准教授として学部・PROFMAT・社会連携・研究を担当。"
 }

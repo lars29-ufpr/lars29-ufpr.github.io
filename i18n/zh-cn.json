@@ -108,9 +108,9 @@
   "about.t2.period": "曾任教职 · Unemat",
   "about.t2.title": "马托格罗索州立大学 (Unemat)",
   "about.t2.desc": "在公立高等教育体系任教，投身数学人才培养与学术建设。",
-  "about.t3.period": "现任 · UFPR / DMAT",
-  "about.t3.title": "巴拉那联邦大学 (UFPR)",
-  "about.t3.desc": "数学系（DMAT）副教授，从事本科教学、PROFMAT、社会推广与科研工作。",
+  "about.t3.period": "曾任教职 · UESC",
+  "about.t3.title": "圣克鲁斯州立大学 (UESC)",
+  "about.t3.desc": "在巴伊亚州立大学任教，从事数学教学、科研与人才培养工作。",
   "about.independentNote": "基础设施说明：本个人学术主页独立托管于 UFPR 校内服务器之外，以确保稳定访问与快速更新。",
   "contact.eyebrow": "联系与主页",
   "contact.title": "联系方式与学术链接",
@@ -134,5 +134,8 @@
   "pubs.venue.academicWork": "学术论文",
   "pubs.venue.scholarRecord": "Google Scholar",
   "pubs.scholarLink": "查看 Google Scholar 完整主页",
-  "footer.visitsUnavailable": "计数器暂不可用（广告拦截或离线）"
+  "footer.visitsUnavailable": "计数器暂不可用（广告拦截或离线）",
+  "about.t4.period": "现任 · UFPR / DMAT",
+  "about.t4.title": "巴拉那联邦大学 (UFPR)",
+  "about.t4.desc": "数学系（DMAT）副教授，从事本科教学、PROFMAT、社会推广与科研工作。"
 }
