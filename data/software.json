@@ -59,8 +59,8 @@
       "accent": "cyan",
       "status": "development",
       "tags": ["Poincaré Disc", "Polynomial Systems", "Infinity Equilibria", "12 i18n"],
-      "webUrl": "https://lars29-ufpr.github.io/retrat/",
-      "repoUrl": "https://github.com/lars29-ufpr/retrat",
+      "webUrl": "[INSERIR_URL_RETRAT]",
+      "repoUrl": "[INSERIR_REPO_RETRAT]",
       "descKey": "software.retrat.desc",
       "roleKey": "software.retrat.role"
     },
