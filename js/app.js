@@ -111,50 +111,34 @@ function renderSoftware() {
 
       const iconHtml =
         sw.iconType === 'image'
-          ? `<img src="${escapeHtml(sw.icon)}" alt="${escapeHtml(sw.name)}" width="48" height="48" loading="lazy" />`
+          ? `<img src="${escapeHtml(sw.icon)}" alt="${escapeHtml(sw.name)}" width="42" height="42" loading="lazy" />`
           : getSvgIcon(sw.icon);
 
       const hasWeb = isConfiguredUrl(sw.webUrl);
-      const hasRepo = isConfiguredUrl(sw.repoUrl);
-      const hasLegacy = isConfiguredUrl(sw.legacyRepoUrl);
+      const hasPortal = isConfiguredUrl(sw.portalUrl);
 
-      const actions = [];
-      if (hasWeb) {
-        actions.push(
-          `<a href="${escapeHtml(sw.webUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(i18n.t('software.openWeb'))} ${getSvgIcon('external')}</a>`
-        );
+      let actionHtml = '';
+      if (isLive && hasWeb) {
+        actionHtml = `<a href="${escapeHtml(sw.webUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(i18n.t('software.openWeb'))} ${getSvgIcon('external')}</a>`;
+      } else if (hasPortal) {
+        actionHtml = `<a href="${escapeHtml(sw.portalUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">${escapeHtml(i18n.t('software.portalTitle'))} ${getSvgIcon('external')}</a>`;
+      } else {
+        actionHtml = `<span class="btn btn-ghost btn-sm btn-disabled">${escapeHtml(i18n.t('software.inDevBadge'))}</span>`;
       }
-      if (hasRepo) {
-        actions.push(
-          `<a href="${escapeHtml(sw.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">${getSvgIcon('github')} ${escapeHtml(i18n.t('software.viewRepo'))}</a>`
-        );
-      }
-      if (!actions.length) {
-        actions.push(
-          `<span class="btn btn-ghost btn-sm btn-disabled">${escapeHtml(i18n.t('software.inDevBadge'))}</span>`
-        );
-      }
-
-      const tagsHtml = (sw.tags || [])
-        .map((tag) => {
-          if (hasLegacy && tag === 'Java 21') {
-            return `<a href="${escapeHtml(sw.legacyRepoUrl)}" target="_blank" rel="noopener noreferrer" class="tag-chip tag-chip-link">${escapeHtml(tag)} ↗</a>`;
-          }
-          return `<span class="tag-chip">${escapeHtml(tag)}</span>`;
-        })
-        .join('');
 
       return `
-        <article class="sw-card">
-          <div class="sw-card-top">
+        <article class="sw-card sw-card-compact">
+          <div class="sw-card-head">
             <div class="sw-icon-box" aria-hidden="true">${iconHtml}</div>
-            <span class="sw-status ${statusClass}">${escapeHtml(statusText)}</span>
+            <div class="sw-card-meta">
+              <div class="sw-name-row">
+                <h3 class="sw-name">${escapeHtml(sw.name)}</h3>
+                <span class="sw-status ${statusClass}">${escapeHtml(statusText)}</span>
+              </div>
+              <p class="sw-role">${escapeHtml(i18n.t(sw.roleKey))}</p>
+            </div>
           </div>
-          <h3 class="sw-name">${escapeHtml(sw.name)}</h3>
-          <p class="sw-role">${escapeHtml(i18n.t(sw.roleKey))}</p>
-          <p class="sw-desc">${escapeHtml(i18n.t(sw.descKey))}</p>
-          <div class="tag-row">${tagsHtml}</div>
-          <div class="sw-actions">${actions.join('')}</div>
+          <div class="sw-actions">${actionHtml}</div>
         </article>
       `;
     })
