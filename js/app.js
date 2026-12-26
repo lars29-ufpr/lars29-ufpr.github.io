@@ -169,14 +169,16 @@ function renderPubFilters() {
     all: state.publications.length,
     article: state.publications.filter((p) => p.type === 'article').length,
     submission: state.publications.filter((p) => p.type === 'submission').length,
-    book: state.publications.filter((p) => p.type === 'book').length
+    book: state.publications.filter((p) => p.type === 'book').length,
+    thesis: state.publications.filter((p) => p.type === 'thesis').length
   };
 
   const defs = [
     { key: 'all', labelKey: 'pubs.filter.all' },
     { key: 'article', labelKey: 'pubs.filter.article' },
     { key: 'submission', labelKey: 'pubs.filter.submission' },
-    { key: 'book', labelKey: 'pubs.filter.book' }
+    { key: 'book', labelKey: 'pubs.filter.book' },
+    { key: 'thesis', labelKey: 'pubs.filter.thesis' }
   ];
 
   bar.innerHTML = defs
@@ -216,7 +218,9 @@ function renderPublications() {
           ? 'pub-badge-published'
           : pub.type === 'book'
             ? 'pub-badge-book'
-            : 'pub-badge-submitted';
+            : pub.type === 'thesis'
+              ? 'pub-badge-thesis'
+              : 'pub-badge-submitted';
 
       const statusText = i18n.t(pub.statusKey);
       const dateText = pub.dateLabelKey
