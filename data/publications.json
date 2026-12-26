@@ -113,15 +113,17 @@
       "id": "aaa-2004-species-survival-eigenvalues",
       "type": "article",
       "year": 2004,
-      "date": "2004",
+      "date": "2004-03",
+      "dateLabelKey": "pubs.date.mar2004",
       "statusKey": "pubs.status.published",
       "venue": "Abstract and Applied Analysis",
-      "details": "2004 (2), pp. 115–131",
+      "details": "Vol. 2004, Iss. 2, pp. 115–131",
       "title": "Species survival versus eigenvalues",
-      "authors": "L. A. R. de Santana, Y. D. Bozhkov, W. C. Ferreira Jr",
-      "doi": "",
-      "url": "",
-      "bibtex": "@article{SantanaBozhkovFerreira2004,\n  author  = {de Santana, L. A. R. and Bozhkov, Y. D. and Ferreira Jr, W. C.},\n  title   = {Species survival versus eigenvalues},\n  journal = {Abstract and Applied Analysis},\n  year    = {2004},\n  number  = {2},\n  pages   = {115--131}\n}"
+      "authors": "Luiz Antonio Ribeiro de Santana, Yuri Dimitrov Bozhkov, Wilson Castro Ferreira Jr.",
+      "doi": "10.1155/S1085337504311024",
+      "url": "https://projecteuclid.org/journals/abstract-and-applied-analysis/volume-2004/issue-2/Species-survival-versus-eigenvalues/10.1155/S1085337504311024.full",
+      "doiUrl": "https://doi.org/10.1155/S1085337504311024",
+      "bibtex": "@article{SantanaBozhkovFerreira2004,\n  author  = {Ribeiro de Santana, Luiz Antonio and Bozhkov, Yuri Dimitrov and Ferreira, Jr., Wilson Castro},\n  title   = {Species survival versus eigenvalues},\n  journal = {Abstract and Applied Analysis},\n  year    = {2004},\n  volume  = {2004},\n  number  = {2},\n  pages   = {115--131},\n  doi     = {10.1155/S1085337504311024},\n  url     = {https://projecteuclid.org/journals/abstract-and-applied-analysis/volume-2004/issue-2/Species-survival-versus-eigenvalues/10.1155/S1085337504311024.full}\n}"
     },
     {
       "id": "santana-2003-persistencia-especies",
