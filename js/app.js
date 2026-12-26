@@ -129,11 +129,6 @@ function renderSoftware() {
           `<a href="${escapeHtml(sw.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">${getSvgIcon('github')} ${escapeHtml(i18n.t('software.viewRepo'))}</a>`
         );
       }
-      if (hasLegacy) {
-        actions.push(
-          `<a href="${escapeHtml(sw.legacyRepoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">${escapeHtml(i18n.t('software.legacyJava'))}</a>`
-        );
-      }
       if (!actions.length) {
         actions.push(
           `<span class="btn btn-ghost btn-sm btn-disabled">${escapeHtml(i18n.t('software.inDevBadge'))}</span>`
@@ -141,7 +136,12 @@ function renderSoftware() {
       }
 
       const tagsHtml = (sw.tags || [])
-        .map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`)
+        .map((tag) => {
+          if (hasLegacy && tag === 'Java 21') {
+            return `<a href="${escapeHtml(sw.legacyRepoUrl)}" target="_blank" rel="noopener noreferrer" class="tag-chip tag-chip-link">${escapeHtml(tag)} ↗</a>`;
+          }
+          return `<span class="tag-chip">${escapeHtml(tag)}</span>`;
+        })
         .join('');
 
       return `
@@ -219,14 +219,17 @@ function renderPublications() {
             : 'pub-badge-submitted';
 
       const statusText = i18n.t(pub.statusKey);
-      const dateText = pub.dateLabelKey ? i18n.t(pub.dateLabelKey) : pub.date || String(pub.year || '');
+      const dateText = pub.dateLabelKey
+        ? i18n.t(pub.dateLabelKey)
+        : pub.date || (pub.year ? String(pub.year) : '');
       const titleText = pub.title && pub.title.trim() ? pub.title : i18n.t(pub.titleFallbackKey || 'pubs.cqd.placeholderTitle');
-      const venueLine = pub.details ? `${pub.venue} · ${pub.details}` : pub.venue;
+      const venueBase = pub.venueKey ? i18n.t(pub.venueKey) : (pub.venue || '');
+      const venueLine = venueBase && pub.details ? `${venueBase} · ${pub.details}` : (venueBase || pub.details || '');
       const summaryText = pub.summaryKey ? i18n.t(pub.summaryKey) : '';
 
       const doiHtml = pub.doi
         ? `<a class="pub-doi" href="${escapeHtml(pub.doiUrl || `https://doi.org/${pub.doi}`)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(pub.doi)}</a>`
-        : `<span class="pub-date">${escapeHtml(dateText)}</span>`;
+        : (dateText ? `<span class="pub-date">${escapeHtml(dateText)}</span>` : '');
 
       const openBtn = isConfiguredUrl(pub.url)
         ? `<a href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(i18n.t('pubs.openArticle'))} ${getSvgIcon('external')}</a>`
@@ -235,11 +238,11 @@ function renderPublications() {
       const bibId = `bib-${pub.id}`;
 
       return `
-        <article class="pub-card">
+        <article class="pub-card${summaryText ? '' : ' pub-card-compact'}">
           <div class="pub-meta">
             <span class="pub-badge ${badgeClass}">${escapeHtml(statusText)}</span>
-            <span class="pub-venue">${escapeHtml(venueLine)}</span>
-            <span class="pub-date">${escapeHtml(dateText)}</span>
+            ${venueLine ? `<span class="pub-venue">${escapeHtml(venueLine)}</span>` : ''}
+            ${dateText ? `<span class="pub-date">${escapeHtml(dateText)}</span>` : ''}
           </div>
           <h3 class="pub-title">${escapeHtml(titleText)}</h3>
           <p class="pub-authors">${escapeHtml(pub.authors)}</p>
@@ -297,12 +300,14 @@ function renderContactAndFooterLinks() {
   const footerIcons = document.getElementById('footer-icons');
   if (!grid || !state.links) return;
 
-  const items = (state.links.contactItems || []).filter((item) => {
+  const visibleItems = (state.links.contactItems || []).filter((item) => {
     if (item.optional && !isConfiguredUrl(item.url)) return false;
     return true;
   });
 
-  grid.innerHTML = items
+  const gridItems = visibleItems.filter((item) => !item.hideInGrid);
+
+  grid.innerHTML = gridItems
     .map((item) => {
       const label = i18n.t(item.labelKey);
       const ready = isConfiguredUrl(item.url);
@@ -339,7 +344,7 @@ function renderContactAndFooterLinks() {
     .join('');
 
   if (footerIcons) {
-    const activeFooterItems = items.filter((it) => isConfiguredUrl(it.url));
+    const activeFooterItems = visibleItems.filter((it) => isConfiguredUrl(it.url));
     footerIcons.innerHTML = activeFooterItems
       .map((it) => {
         const label = i18n.t(it.labelKey);
@@ -372,41 +377,87 @@ function setupEmailCopyButton() {
   });
 }
 
-function initVisitorCounter() {
+function formatVisitCount(value) {
+  const digits = String(value ?? '').replace(/[^\d]/g, '');
+  if (!digits) return null;
+  const n = Number(digits);
+  if (!Number.isFinite(n) || n < 0) return null;
+  return n < 100000 ? String(n).padStart(5, '0') : n.toLocaleString('en-US');
+}
+
+async function initVisitorCounter() {
   const analytics = state.links?.analytics;
-  if (!analytics || !analytics.enabled || !analytics.goatcounterSite) return;
-  const site = String(analytics.goatcounterSite).trim();
-  if (!site || site.startsWith('[')) return;
-
-  // Inject lightweight GoatCounter tracker (privacy-friendly, zero cookies)
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://gc.zgo.at/count.js';
-  script.setAttribute('data-goatcounter', `https://${site}.goatcounter.com/count`);
-  document.body.appendChild(script);
-
   const wrap = document.getElementById('visit-counter');
   const countEl = document.getElementById('visit-counter-value');
-  if (!wrap || !countEl) return;
+  if (!wrap || !countEl || !analytics || !analytics.enabled) return;
 
-  // Query public counter endpoint with graceful silent fallback if blocked or not yet enabled
-  const loadCount = () => {
-    fetch(`https://${site}.goatcounter.com/counter/TOTAL.json`, { cache: 'no-cache' })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (!data || !data.count) return;
-        const raw = String(data.count).replace(/[^\d]/g, '');
-        if (!raw) return;
-        const formatted = raw.length < 5 ? raw.padStart(5, '0') : data.count;
-        countEl.textContent = formatted;
-        wrap.hidden = false;
-      })
-      .catch(() => {
-        // Silent fallback if blocked by adblocker or GoatCounter site is not yet activated
-      });
+  wrap.hidden = false;
+
+  const setFormatted = (val) => {
+    const formatted = formatVisitCount(val);
+    if (!formatted) return false;
+    countEl.textContent = formatted;
+    wrap.removeAttribute('title');
+    return true;
   };
 
-  setTimeout(loadCount, 900);
+  // 1) Try GoatCounter if configured & active (privacy-friendly, zero cookies)
+  const gcSite = String(analytics.goatcounterSite || '').trim();
+  if (gcSite && !gcSite.startsWith('[')) {
+    try {
+      const resp = await fetch(`https://${gcSite}.goatcounter.com/counter/TOTAL.json`, { cache: 'no-cache' });
+      const contentType = resp.headers.get('content-type') || '';
+      if (resp.ok && contentType.includes('application/json')) {
+        const data = await resp.json();
+        // Inject GoatCounter tracker script once confirmed active
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://gc.zgo.at/count.js';
+        script.setAttribute('data-goatcounter', `https://${gcSite}.goatcounter.com/count`);
+        document.body.appendChild(script);
+        if (setFormatted(data?.count)) return;
+      }
+    } catch {
+      // Fall through to lightweight open counter fallback
+    }
+  }
+
+  // 2) Zero-config public fallback counter (Abacus, session-deduplicated)
+  const ns = String(analytics.fallbackNamespace || 'lars29-ufpr').trim();
+  const key = String(analytics.fallbackKey || 'homepage').trim();
+  const sessionFlag = `visit_counted_${ns}_${key}`;
+  let alreadyCounted = false;
+  try {
+    alreadyCounted = sessionStorage.getItem(sessionFlag) === '1';
+  } catch {}
+
+  const isLocalPreview = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+  const endpoint = (alreadyCounted || isLocalPreview)
+    ? `https://abacus.jasoncameron.dev/info/${encodeURIComponent(ns)}/${encodeURIComponent(key)}`
+    : `https://abacus.jasoncameron.dev/hit/${encodeURIComponent(ns)}/${encodeURIComponent(key)}`;
+
+  try {
+    const resp = await fetch(endpoint, { cache: 'no-cache' });
+    if (resp.ok) {
+      const data = await resp.json();
+      if (typeof data?.value === 'number' && data.value >= 0) {
+        if (!alreadyCounted && !isLocalPreview) {
+          try { sessionStorage.setItem(sessionFlag, '1'); } catch {}
+        }
+        if (setFormatted(data.value)) return;
+      } else if (isLocalPreview) {
+        // Counter hasn't had its first production hit yet
+        countEl.textContent = '00001';
+        return;
+      }
+    }
+  } catch {
+    // Silent fallback when blocked by adblocker or offline
+  }
+
+  // 3) Graceful discreet fallback when blocked/offline
+  countEl.textContent = '—';
+  wrap.title = i18n.t('footer.visitsUnavailable');
 }
 
 function setupNavigation() {

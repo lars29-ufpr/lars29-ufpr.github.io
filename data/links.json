@@ -4,8 +4,10 @@
   "analytics": {
     "provider": "goatcounter",
     "goatcounterSite": "lars29-ufpr",
+    "fallbackNamespace": "lars29-ufpr",
+    "fallbackKey": "homepage",
     "enabled": true,
-    "note": "Crie sua conta gratuita em goatcounter.com com o subdomínio acima (ou altere goatcounterSite) e ative Settings -> Allow adding visitor counts on your website."
+    "note": "Usa GoatCounter quando lars29-ufpr.goatcounter.com estiver ativado (Settings -> Allow adding visitor counts) e faz fallback automático para contador público leve (Abacus) sem cadastro."
   },
   "primary": {
     "suiteEdo": "https://lars29-ufpr.github.io/suite-edo/",
@@ -27,7 +29,8 @@
       "value": "lars@ufpr.br",
       "url": "mailto:lars@ufpr.br",
       "icon": "mail",
-      "external": false
+      "external": false,
+      "hideInGrid": true
     },
     {
       "id": "suiteEdo",
@@ -80,7 +83,7 @@
     {
       "id": "scholar",
       "labelKey": "links.scholar",
-      "value": "Google Scholar",
+      "value": "scholar.google.com",
       "url": "https://scholar.google.com/citations?user=lyPXNiAAAAAJ",
       "icon": "graduation",
       "external": true

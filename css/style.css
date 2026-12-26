@@ -715,6 +715,17 @@ select {
   padding: 2px 8px;
 }
 
+.tag-chip-link {
+  color: var(--accent-cyan-bright);
+  border-color: rgba(56, 189, 248, 0.28);
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.tag-chip-link:hover {
+  background: var(--accent-cyan-dim);
+  border-color: rgba(56, 189, 248, 0.52);
+}
+
 .sw-actions {
   display: flex;
   flex-wrap: wrap;
@@ -725,11 +736,34 @@ select {
 
 /* ---------- Publications ---------- */
 
+.pub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin-bottom: 24px;
+}
+
 .pub-filters {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 24px;
+}
+
+.pub-scholar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-cyan);
+  transition: color 0.16s ease;
+}
+
+.pub-scholar-link:hover {
+  color: var(--accent-cyan-bright);
+  text-decoration: underline;
 }
 
 .filter-btn {
@@ -767,7 +801,7 @@ select {
 .pub-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
 }
 
 .pub-card {
@@ -777,6 +811,14 @@ select {
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.04);
   transition: border-color 0.2s ease;
+}
+
+.pub-card-compact {
+  padding: 18px 22px;
+}
+
+.pub-card-compact .pub-authors {
+  margin-bottom: 12px;
 }
 
 .pub-card:hover {
