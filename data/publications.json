@@ -85,15 +85,17 @@
       "id": "cnmac-2014-leonel-predador-presa",
       "type": "article",
       "year": 2014,
-      "date": "2014",
+      "date": "2014-12",
+      "dateLabelKey": "pubs.date.dec2014",
       "statusKey": "pubs.status.published",
       "venue": "Proceeding Series of the Brazilian Society of Computational and Applied Mathematics",
-      "details": "",
+      "details": "Vol. 2, No. 1 (CMAC Sul) · e-ISSN 2359-0793",
       "title": "Dinâmica de um Sistema Predador-Presa com Ocorrência de Doença Contagiosa na População de Presas",
-      "authors": "D. F. F. Leonel, C. H. dos Santos, L. M. Gramani, L. A. R. de Santana",
-      "doi": "",
-      "url": "",
-      "bibtex": "@inproceedings{LeonelSantosGramaniSantana2014,\n  author    = {Leonel, D. F. F. and dos Santos, C. H. and Gramani, L. M. and de Santana, L. A. R.},\n  title     = {Din{\\^a}mica de um Sistema Predador-Presa com Ocorr{\\^e}ncia de Doen{\\c{c}}a Contagiosa na Popula{\\c{c}}{\\~a}o de Presas},\n  booktitle = {Proceeding Series of the Brazilian Society of Computational and Applied Mathematics},\n  year      = {2014}\n}"
+      "authors": "Danilo F. F. Leonel, Carlos Henrique dos Santos, Liliana M. Gramani, Luiz Antonio Ribeiro de Santana",
+      "doi": "10.5540/03.2014.002.01.0009",
+      "url": "https://proceedings.sbmac.org.br/sbmac/article/view/230",
+      "doiUrl": "https://doi.org/10.5540/03.2014.002.01.0009",
+      "bibtex": "@inproceedings{LeonelSantosGramaniSantana2014,\n  author    = {Leonel, Danilo F. F. and dos Santos, Carlos Henrique and Gramani, Liliana M. and Ribeiro de Santana, Luiz Antonio},\n  title     = {Din{\\^a}mica de um Sistema Predador-Presa com Ocorr{\\^e}ncia de Doen{\\c{c}}a Contagiosa na Popula{\\c{c}}{\\~a}o de Presas},\n  booktitle = {Proceeding Series of the Brazilian Society of Computational and Applied Mathematics},\n  year      = {2014},\n  volume    = {2},\n  number    = {1},\n  issn      = {2359-0793},\n  doi       = {10.5540/03.2014.002.01.0009},\n  url       = {https://proceedings.sbmac.org.br/sbmac/article/view/230}\n}"
     },
     {
       "id": "rmufop-2013-sabeti-ondas-viajantes",
