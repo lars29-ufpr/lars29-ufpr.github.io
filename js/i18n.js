@@ -62,7 +62,7 @@ export async function loadLocaleBundle(code) {
   const normalized = matchSupportedLang(code) || 'en';
   if (bundleCache.has(normalized)) return bundleCache.get(normalized);
 
-  const resp = await fetch(`./i18n/${normalized}.json`, { cache: 'default' });
+  const resp = await fetch(`./i18n/${normalized}.json`, { cache: 'no-cache' });
   if (!resp.ok) {
     if (normalized !== 'en') return loadLocaleBundle('en');
     throw new Error(`Failed to load i18n/${normalized}.json`);

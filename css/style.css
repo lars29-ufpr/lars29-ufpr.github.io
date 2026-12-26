@@ -1224,6 +1224,25 @@ select {
   font-weight: 650;
 }
 
+.timeline-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--text-primary);
+  transition: color 0.16s ease;
+}
+
+.timeline-link:hover {
+  color: var(--accent-cyan-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.timeline-link .ext-arrow {
+  font-size: 0.84em;
+  color: var(--accent-cyan);
+}
+
 .timeline-item p {
   margin: 0;
   font-size: 0.9rem;

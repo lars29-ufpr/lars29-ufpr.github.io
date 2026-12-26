@@ -530,9 +530,9 @@ async function init() {
   try {
     const [, linksResp, swResp, pubResp] = await Promise.all([
       i18n.init(),
-      fetch('./data/links.json'),
-      fetch('./data/software.json'),
-      fetch('./data/publications.json')
+      fetch('./data/links.json', { cache: 'no-cache' }),
+      fetch('./data/software.json', { cache: 'no-cache' }),
+      fetch('./data/publications.json', { cache: 'no-cache' })
     ]);
 
     if (linksResp.ok) state.links = await linksResp.json();
