@@ -110,6 +110,20 @@
       "bibtex": "@article{SabetiSantana2013,\n  author  = {Sabeti, Mehran and Ribeiro de Santana, Luiz Antonio},\n  title   = {Solu{\\c{c}}{\\~o}es de Ondas Viajantes em um Sistema Difusivo Predador-Presa N{\\~a}o Local},\n  journal = {Revista de Matem{\\'a}tica da UFOP},\n  year    = {2013},\n  volume  = {2},\n  number  = {1},\n  issn    = {2237-8103},\n  url     = {https://periodicos.ufop.br/rmat/pt_BR/article/view/123}\n}"
     },
     {
+      "id": "clab-2007-bobko-insetos-estereis",
+      "type": "article",
+      "year": 2007,
+      "date": "2007",
+      "statusKey": "pubs.status.published",
+      "venue": "Anais do V Congresso Latino-Americano de Biomatemática (V CLAB)",
+      "details": "p. 69 · IMECC/UNICAMP · Campinas, SP",
+      "title": "Alguns aspectos das dinâmicas vital e de propagação de insetos introduzindo indivíduos estéreis",
+      "authors": "Nara Bobko, Luiz Antonio Ribeiro de Santana",
+      "doi": "",
+      "url": "",
+      "bibtex": "@inproceedings{BobkoSantana2007,\n  author    = {Bobko, Nara and Santana, Luiz Antonio Ribeiro de},\n  title     = {Alguns aspectos das din{\\^a}micas vital e de propaga{\\c{c}}{\\~a}o de insetos introduzindo indiv{\\'\\i}duos est{\\'e}reis},\n  booktitle = {Anais do V Congresso Latino-Americano de Biomatem{\\'a}tica (V CLAB)},\n  year      = {2007},\n  pages     = {69},\n  address   = {Campinas, SP},\n  publisher = {IMECC/UNICAMP}\n}"
+    },
+    {
       "id": "aaa-2004-species-survival-eigenvalues",
       "type": "article",
       "year": 2004,
@@ -208,20 +222,6 @@
       "doi": "",
       "url": "",
       "bibtex": "@misc{LeonelGramaniSantanaDoenca,\n  author = {Leonel, D. F. F. and Gramani, L. M. and de Santana, L. A. R.},\n  title  = {Modelo de Preda{\\c{c}}{\\~a}o Seletiva: Ocorr{\\^e}ncia de Doen{\\c{c}}a Contagiosa na Popula{\\c{c}}{\\~a}o de Presas}\n}"
-    },
-    {
-      "id": "bobko-santana-ondas-viajantes",
-      "type": "article",
-      "year": null,
-      "date": "",
-      "statusKey": "pubs.status.published",
-      "venueKey": "pubs.venue.scholarRecord",
-      "details": "",
-      "title": "Estudo de Soluções de Ondas Viajantes para Equações de Reação-Difusão",
-      "authors": "N. Bobko, L. A. R. de Santana",
-      "doi": "",
-      "url": "",
-      "bibtex": "@misc{BobkoSantanaOndasViajantes,\n  author = {Bobko, N. and de Santana, L. A. R.},\n  title  = {Estudo de Solu{\\c{c}}{\\~o}es de Ondas Viajantes para Equa{\\c{c}}{\\~o}es de Rea{\\c{c}}{\\~a}o-Difus{\\~a}o}\n}"
     }
   ]
 }
