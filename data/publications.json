@@ -126,6 +126,22 @@
       "bibtex": "@inproceedings{BobkoSantana2007,\n  author    = {Bobko, Nara and Santana, Luiz Antonio Ribeiro de},\n  title     = {Alguns aspectos das din{\\^a}micas vital e de propaga{\\c{c}}{\\~a}o de insetos introduzindo indiv{\\'\\i}duos est{\\'e}reis},\n  booktitle = {Anais do V Congresso Latino-Americano de Biomatem{\\'a}tica (V CLAB)},\n  year      = {2007},\n  pages     = {69},\n  address   = {Campinas, SP},\n  publisher = {IMECC/UNICAMP}\n}"
     },
     {
+      "id": "amrx-2005-multiscale-methods-striped-patterns",
+      "type": "article",
+      "year": 2005,
+      "date": "2005-01",
+      "dateLabelKey": "pubs.date.jan2005",
+      "statusKey": "pubs.status.published",
+      "venue": "Applied Mathematics Research eXpress",
+      "details": "Vol. 2005, Iss. 2, pp. 11–37 · ISSN 1687-1200",
+      "title": "Multiscale methods and survival criteria for diffusive species in striped patterns",
+      "authors": "Luiz Antonio Ribeiro de Santana, Yuri Dimitrov Bozhkov, Wilson Castro Ferreira Jr.",
+      "doi": "10.1155/AMRX.2005.11",
+      "url": "https://academic.oup.com/amrx/article/2005/2/11/241271",
+      "doiUrl": "https://doi.org/10.1155/AMRX.2005.11",
+      "bibtex": "@article{SantanaBozhkovFerreira2005,\n  author  = {Ribeiro de Santana, Luiz Antonio and Bozhkov, Yuri Dimitrov and Ferreira, Jr., Wilson Castro},\n  title   = {Multiscale methods and survival criteria for diffusive species in striped patterns},\n  journal = {Applied Mathematics Research eXpress},\n  year    = {2005},\n  month   = jan,\n  volume  = {2005},\n  number  = {2},\n  pages   = {11--37},\n  issn    = {1687-1200},\n  doi     = {10.1155/AMRX.2005.11},\n  url     = {https://academic.oup.com/amrx/article/2005/2/11/241271},\n  eprint  = {https://academic.oup.com/amrx/article-pdf/2005/2/11/6920281/2005-2-11.pdf}\n}"
+    },
+    {
       "id": "aaa-2004-species-survival-eigenvalues",
       "type": "article",
       "year": 2004,
