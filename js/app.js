@@ -14,7 +14,7 @@ function isConfiguredUrl(url) {
   if (!url || typeof url !== 'string') return false;
   const trimmed = url.trim();
   if (!trimmed || trimmed.startsWith('[')) return false;
-  return /^(https?:\/\/|mailto:)/i.test(trimmed);
+  return /^(https?:\/\/|mailto:|\.?\/|docs\/|assets\/)/i.test(trimmed);
 }
 
 function escapeHtml(str) {
@@ -219,8 +219,10 @@ function renderPublications() {
         ? `<a class="pub-doi" href="${escapeHtml(pub.doiUrl || `https://doi.org/${pub.doi}`)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(pub.doi)}</a>`
         : (dateText ? `<span class="pub-date">${escapeHtml(dateText)}</span>` : '');
 
+      const isPdfLink = typeof pub.url === 'string' && /\.pdf($|\?)/i.test(pub.url.trim());
+      const openLabel = i18n.t(pub.openLabelKey || (isPdfLink ? 'pubs.openPdf' : 'pubs.openArticle'));
       const openBtn = isConfiguredUrl(pub.url)
-        ? `<a href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(i18n.t('pubs.openArticle'))} ${getSvgIcon('external')}</a>`
+        ? `<a href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${isPdfLink ? `${getSvgIcon('file')} ` : ''}${escapeHtml(openLabel)} ${getSvgIcon('external')}</a>`
         : '';
 
       const bibId = `bib-${pub.id}`;

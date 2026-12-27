@@ -51,7 +51,7 @@
   "pubs.filter.article": "Articles",
   "pubs.filter.submission": "Enviaments",
   "pubs.filter.book": "Llibre",
-  "pubs.filter.thesis": "Tesi",
+  "pubs.filter.thesis": "Tesis i Dissertacions",
   "pubs.status.published": "Publicat",
   "pubs.status.submitted": "Enviat",
   "pubs.status.inProgress": "En desenvolupament",
@@ -142,5 +142,9 @@
   "footer.visitsUnavailable": "Comptador no disponible (bloquejador o fora de línia)",
   "about.t4.period": "Actual · UFPR / DMAT",
   "about.t4.title": "Universitat Federal de Paraná (UFPR)",
-  "about.t4.desc": "Professor Associat (Classe C, Nivell 004) al DMAT, actiu en grau, PROFMAT, extensió i recerca."
+  "about.t4.desc": "Professor Associat (Classe C, Nivell 004) al DMAT, actiu en grau, PROFMAT, extensió i recerca.",
+  "pubs.status.dissertation": "Tesi de Màster",
+  "pubs.openPdf": "Obrir PDF",
+  "pubs.stefan1999.summary": "Tesi de Màster en Matemàtica Aplicada a la Universidade Estadual de Campinas (UNICAMP) — IMECC, dirigida pel Prof. Dr. José Luiz Boldrini, amb finançament de CAPES. PDF/A cercable (76 pàgines) disponible directament en aquest repositori, amb registre oficial al Repositori Institucional de la Unicamp.",
+  "about.t1.dissertationLink": "Tesi de Màster (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)"
 }

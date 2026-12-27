@@ -51,7 +51,7 @@
   "pubs.filter.article": "Статті",
   "pubs.filter.submission": "Подання",
   "pubs.filter.book": "Книга",
-  "pubs.filter.thesis": "Дисертація",
+  "pubs.filter.thesis": "Дисертації",
   "pubs.status.published": "Опубліковано",
   "pubs.status.submitted": "Подано",
   "pubs.status.inProgress": "У розробці",
@@ -142,5 +142,9 @@
   "footer.visitsUnavailable": "Лічильник недоступний (блокувальник або офлайн)",
   "about.t4.period": "Нині · UFPR / DMAT",
   "about.t4.title": "Федеральний університет Парани (UFPR)",
-  "about.t4.desc": "Доцент кафедри математики (DMAT): бакалаврат, PROFMAT, просвітницькі проєкти та дослідження."
+  "about.t4.desc": "Доцент кафедри математики (DMAT): бакалаврат, PROFMAT, просвітницькі проєкти та дослідження.",
+  "pubs.status.dissertation": "Магістерська дисертація",
+  "pubs.openPdf": "Відкрити PDF",
+  "pubs.stefan1999.summary": "Магістерська дисертація з прикладної математики в Universidade Estadual de Campinas (UNICAMP) — IMECC, науковий керівник проф. д-р Жозе Луїс Болдріні (Prof. Dr. José Luiz Boldrini), за підтримки CAPES. Повнотекстовий PDF/A з OCR (76 стор.) доступний безпосередньо в цьому репозиторії; офіційний запис зберігається в інституційному репозиторії Unicamp.",
+  "about.t1.dissertationLink": "Магістерська дисертація (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)"
 }

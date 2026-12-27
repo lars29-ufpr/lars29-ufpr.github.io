@@ -142,5 +142,9 @@
   "footer.visitsUnavailable": "计数器暂不可用（广告拦截或离线）",
   "about.t4.period": "现任 · UFPR / DMAT",
   "about.t4.title": "巴拉那联邦大学 (UFPR)",
-  "about.t4.desc": "数学系（DMAT）副教授，从事本科教学、PROFMAT、社会推广与科研工作。"
+  "about.t4.desc": "数学系（DMAT）副教授，从事本科教学、PROFMAT、社会推广与科研工作。",
+  "pubs.status.dissertation": "硕士学位论文",
+  "pubs.openPdf": "打开 PDF",
+  "pubs.stefan1999.summary": "巴西坎皮纳斯州立大学（UNICAMP）数学、统计与科学计算研究所（IMECC）应用数学硕士学位论文，导师为 Prof. Dr. José Luiz Boldrini，获 CAPES 资助。本仓库直接提供可检索的 76 页 PDF/A 全文，官方馆藏记录收录于 Unicamp 机构知识库。",
+  "about.t1.dissertationLink": "硕士学位论文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）"
 }

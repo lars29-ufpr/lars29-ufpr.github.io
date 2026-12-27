@@ -51,7 +51,7 @@
   "pubs.filter.article": "論文",
   "pubs.filter.submission": "投稿中",
   "pubs.filter.book": "著書",
-  "pubs.filter.thesis": "博士論文",
+  "pubs.filter.thesis": "学位論文",
   "pubs.status.published": "掲載済み",
   "pubs.status.submitted": "投稿中",
   "pubs.status.inProgress": "執筆中",
@@ -142,5 +142,9 @@
   "footer.visitsUnavailable": "カウンターを利用できません（ブロッカーまたはオフライン）",
   "about.t4.period": "現職 · UFPR / DMAT",
   "about.t4.title": "パラナ連邦大学 (UFPR)",
-  "about.t4.desc": "数学科（DMAT）准教授として学部・PROFMAT・社会連携・研究を担当。"
+  "about.t4.desc": "数学科（DMAT）准教授として学部・PROFMAT・社会連携・研究を担当。",
+  "pubs.status.dissertation": "修士論文",
+  "pubs.openPdf": "PDF を開く",
+  "pubs.stefan1999.summary": "カンピーナス州立大学（UNICAMP）IMECC 応用数学専攻 修士論文（指導教員：Prof. Dr. José Luiz Boldrini、CAPES 助成）。検索可能な PDF/A 全文（76頁）を本リポジトリから直接閲覧でき、公式記録は Unicamp 機関リポジトリに収録されています。",
+  "about.t1.dissertationLink": "修士論文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）"
 }

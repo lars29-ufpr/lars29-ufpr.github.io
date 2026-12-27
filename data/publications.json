@@ -170,6 +170,22 @@
       "doi": "",
       "url": "",
       "bibtex": "@phdthesis{Santana2003,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Algumas considera{\\c{c}}{\\~o}es te{\\'o}ricas sobre a persist{\\^e}ncia de esp{\\'e}cies em meios heterog{\\^e}neos},\n  school  = {Universidade Estadual de Campinas, Instituto de Matem{\\'a}tica, Estat{\\'i}stica e Computa{\\c{c}}{\\~a}o Cient{\\'i}fica},\n  year    = {2003},\n  address = {Campinas, SP},\n  type    = {Tese (Doutorado em Matem{\\'a}tica Aplicada)}\n}"
+    },
+    {
+      "id": "santana-1999-dissertacao-stefan",
+      "type": "thesis",
+      "year": 1999,
+      "date": "1999",
+      "statusKey": "pubs.status.dissertation",
+      "venue": "Universidade Estadual de Campinas (UNICAMP) — IMECC",
+      "details": "Dissertação (Mestrado em Matemática Aplicada) · Campinas, SP",
+      "title": "Problema de Stefan de uma fase: o caso unidimensional",
+      "authors": "Luiz Antonio Ribeiro de Santana",
+      "doi": "",
+      "url": "docs/santana-1999-dissertacao-stefan.pdf",
+      "openLabelKey": "pubs.openPdf",
+      "summaryKey": "pubs.stefan1999.summary",
+      "bibtex": "@mastersthesis{santana1999stefan,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Problema de Stefan de uma fase: o caso unidimensional},\n  school  = {Universidade Estadual de Campinas (UNICAMP) -- IMECC},\n  year    = {1999},\n  address = {Campinas, SP},\n  type    = {Disserta{\\c{c}}{\\~a}o (Mestrado em Matem{\\'a}tica Aplicada)},\n  note    = {Orientador: Prof. Dr. Jos{\\'e} Luiz Boldrini. Fomento: CAPES.},\n  url     = {https://lars29-ufpr.github.io/docs/santana-1999-dissertacao-stefan.pdf}\n}"
     }
   ]
 }
