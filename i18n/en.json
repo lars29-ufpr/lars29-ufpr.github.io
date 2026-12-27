@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "Master's Dissertation (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "View Reference",
   "pubs.phd2003.summary": "Ph.D. thesis in Applied Mathematics (IMECC / UNICAMP). Full-text access is subject to the availability of Unicamp's repository/LibDigi (physical copy preserved, with no local digitization).",
-  "pubs.filter.communication": "Communications",
+  "pubs.filter.communication": "Communications & Archive",
   "pubs.status.communication": "Extended Abstract / Communication",
   "pubs.date.pendingConfirmation": "Year/venue pending",
   "pubs.keywordsLabel": "Keywords",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "Population Dynamics",
   "pubs.bobko.kw2": "Traveling Waves",
   "pubs.bobko.kw3": "Pest Control",
-  "pubs.bobko.note": "Note: publication year and venue are still awaiting documentary confirmation."
+  "pubs.bobko.note": "Note: publication year and venue are still awaiting documentary confirmation.",
+  "pubs.status.archive": "Historical Archive / Outreach",
+  "pubs.pombos.venue": "Expository text derived from B.S. Thesis (TCC) · Mathematics, UFPR",
+  "pubs.pombos.affiliation": "Department of Mathematics, Federal University of Paraná (UFPR) — text derived from the undergraduate Mathematics senior thesis (TCC, Curitiba, 2014).",
+  "pubs.pombos.summary": "Expository combinatorics text derived from a UFPR undergraduate Mathematics thesis (TCC, 2014), presenting six nontrivial applications of the Pigeonhole Principle (lossless data compression, telephone area codes, mutilated chessboard tiling, number theory, spatial geometry, and Diophantine approximation).",
+  "pubs.pombos.kw1": "Pigeonhole Principle",
+  "pubs.pombos.kw2": "Combinatorics",
+  "pubs.pombos.kw3": "Mathematical Outreach",
+  "pubs.pombos.note": "Historical record preserved from a working/submission copy (without retroactive mathematical editing); the original file contains wording and notation inaccuracies (notably in Application 6), and the official RPM website experiences instability."
 }

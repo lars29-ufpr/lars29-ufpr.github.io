@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "硕士学位论文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）",
   "pubs.openReference": "查看记录",
   "pubs.phd2003.summary": "应用数学博士论文（IMECC / UNICAMP）。全文获取取决于 Unicamp 机构知识库 / LibDigi 的可用性（纸质本已保存，暂无本地数字化版本）。",
-  "pubs.filter.communication": "研究简报",
+  "pubs.filter.communication": "研究简报与档案",
   "pubs.status.communication": "扩展摘要 / 研究简报",
   "pubs.date.pendingConfirmation": "年份/会议待确认",
   "pubs.keywordsLabel": "关键词",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "种群动力学",
   "pubs.bobko.kw2": "行波",
   "pubs.bobko.kw3": "害虫防治",
-  "pubs.bobko.note": "说明：发表年份与学术会议信息尚待文献进一步核实。"
+  "pubs.bobko.note": "说明：发表年份与学术会议信息尚待文献进一步核实。",
+  "pubs.status.archive": "历史档案 / 科普短文",
+  "pubs.pombos.venue": "源自本科毕业论文（TCC）的科普文本 · UFPR 数学系",
+  "pubs.pombos.affiliation": "巴拉那联邦大学（UFPR）数学系 — 源自数学本科毕业论文（TCC，库里蒂巴，2014年）。",
+  "pubs.pombos.summary": "源自 UFPR 2014 年数学本科毕业论文（TCC）的组合数学教学与科普短文，介绍了抽屉原理的六个非平凡应用（无损数据压缩、电话区号、残缺棋盘多米诺覆盖、数论、空间几何与丢番图逼近）。",
+  "pubs.pombos.kw1": "抽屉原理",
+  "pubs.pombos.kw2": "组合数学",
+  "pubs.pombos.kw3": "数学科普",
+  "pubs.pombos.note": "本文件作为历史档案保留自工作稿/投稿副本（未进行事后数学修订）；原始文档存在文字与记号上的不精确之处（尤其是应用 6），且 RPM 官方网站存在访问不稳定的情况。"
 }

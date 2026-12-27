@@ -68,20 +68,6 @@
       "bibtex": "@book{RibeiroDeSantana2026FluxoBiomatematica,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {Fluxo de Trabalho Cient{\\'i}fico com Biomatem{\\'a}tica},\n  note   = {Em desenvolvimento -- integrando dfieldX, pplaneX, dplane e FlexPDE},\n  year   = {2026}\n}"
     },
     {
-      "id": "rpm-2016-pilato-pombos",
-      "type": "article",
-      "year": 2016,
-      "date": "2016",
-      "statusKey": "pubs.status.published",
-      "venue": "Revista do Professor de Matemática",
-      "details": "Vol. 34, No. 91 · ISSN 0102-4981 · São Paulo",
-      "title": "É melhor dois pombos numa gaiola do que um voando sozinho",
-      "authors": "Déborah Pilato, Luiz Antonio Ribeiro de Santana",
-      "doi": "",
-      "url": "",
-      "bibtex": "@article{PilatoSantana2016,\n  author  = {Pilato, D{\\'e}borah and Santana, Luiz Antonio Ribeiro de},\n  title   = {{\\'E} melhor dois pombos numa gaiola do que um voando sozinho},\n  journal = {Revista do Professor de Matem{\\'a}tica},\n  year    = {2016},\n  volume  = {34},\n  number  = {91},\n  issn    = {0102-4981},\n  address = {S{\\~a}o Paulo}\n}"
-    },
-    {
       "id": "cnmac-2014-leonel-predador-presa",
       "type": "article",
       "year": 2014,
@@ -96,6 +82,29 @@
       "url": "https://proceedings.sbmac.org.br/sbmac/article/view/230",
       "doiUrl": "https://doi.org/10.5540/03.2014.002.01.0009",
       "bibtex": "@inproceedings{LeonelSantosGramaniSantana2014,\n  author    = {Leonel, Danilo F. F. and dos Santos, Carlos Henrique and Gramani, Liliana M. and Ribeiro de Santana, Luiz Antonio},\n  title     = {Din{\\^a}mica de um Sistema Predador-Presa com Ocorr{\\^e}ncia de Doen{\\c{c}}a Contagiosa na Popula{\\c{c}}{\\~a}o de Presas},\n  booktitle = {Proceeding Series of the Brazilian Society of Computational and Applied Mathematics},\n  year      = {2014},\n  volume    = {2},\n  number    = {1},\n  issn      = {2359-0793},\n  doi       = {10.5540/03.2014.002.01.0009},\n  url       = {https://proceedings.sbmac.org.br/sbmac/article/view/230}\n}"
+    },
+    {
+      "id": "pilato-santana-2014-casa-dos-pombos-acervo",
+      "type": "communication",
+      "year": 2014,
+      "date": "2014",
+      "statusKey": "pubs.status.archive",
+      "venueKey": "pubs.pombos.venue",
+      "details": "",
+      "title": "É melhor dois pombos numa gaiola, do que um voando sozinho",
+      "authors": "Deborah Baptista Pilato; Luiz Antonio Ribeiro de Santana",
+      "affiliationKey": "pubs.pombos.affiliation",
+      "keywordsKeys": [
+        "pubs.pombos.kw1",
+        "pubs.pombos.kw2",
+        "pubs.pombos.kw3"
+      ],
+      "doi": "",
+      "url": "docs/pilato-santana-casa-dos-pombos-acervo.pdf",
+      "openLabelKey": "pubs.openPdf",
+      "summaryKey": "pubs.pombos.summary",
+      "noteKey": "pubs.pombos.note",
+      "bibtex": "@misc{PilatoSantana2014CasaDosPombos,\n  author       = {Pilato, Deborah Baptista and Ribeiro de Santana, Luiz Antonio},\n  title        = {{\\'E} melhor dois pombos numa gaiola, do que um voando sozinho},\n  howpublished = {Acervo hist{\\'o}rico / texto de divulga{\\c{c}}{\\~a}o derivado de TCC (Matem{\\'a}tica, UFPR)},\n  year         = {2014},\n  address      = {Curitiba, PR},\n  note         = {Registro hist{\\'o}rico preservado a partir de c{\\'o}pia de trabalho/submiss{\\~a}o (sem edi{\\c{c}}{\\~a}o matem{\\'a}tica retroativa); o arquivo original cont{\\'e}m imprecis{\\~o}es de reda{\\c{c}}{\\~a}o e nota{\\c{c}}{\\~a}o (notadamente na Aplica{\\c{c}}{\\~a}o 6) e o site oficial da RPM apresenta instabilidade.},\n  url          = {https://lars29-ufpr.github.io/docs/pilato-santana-casa-dos-pombos-acervo.pdf}\n}"
     },
     {
       "id": "rmufop-2013-sabeti-ondas-viajantes",

@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "Mémoire de Master (1999) : Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Voir la Référence",
   "pubs.phd2003.summary": "Thèse de Doctorat en Mathématiques Appliquées (IMECC / UNICAMP). L'accès au texte intégral dépend de la disponibilité du dépôt/LibDigi de l'Unicamp (exemplaire physique conservé, sans numérisation locale).",
-  "pubs.filter.communication": "Communications",
+  "pubs.filter.communication": "Communications & Archives",
   "pubs.status.communication": "Résumé étendu / Communication",
   "pubs.date.pendingConfirmation": "Année/événement à confirmer",
   "pubs.keywordsLabel": "Mots-clés",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "Dynamique des Populations",
   "pubs.bobko.kw2": "Ondes Progressives",
   "pubs.bobko.kw3": "Lutte contre les Ravageurs",
-  "pubs.bobko.note": "Note : l'année et le colloque de publication restent en attente de confirmation documentaire."
+  "pubs.bobko.note": "Note : l'année et le colloque de publication restent en attente de confirmation documentaire.",
+  "pubs.status.archive": "Archive historique / Vulgarisation",
+  "pubs.pombos.venue": "Texte de vulgarisation issu d'un mémoire de licence (TCC) · Mathématiques, UFPR",
+  "pubs.pombos.affiliation": "Département de Mathématiques, Université Fédérale du Paraná (UFPR) — texte issu du mémoire de fin d'études de licence en Mathématiques (Curitiba, 2014).",
+  "pubs.pombos.summary": "Texte de vulgarisation en combinatoire issu d'un mémoire de licence de l'UFPR (2014), présentant six applications non triviales du principe des tiroirs de Dirichlet (compression sans perte, indicatifs téléphoniques, pavage d'un échiquier amputé, théorie des nombres, géométrie dans l'espace et approximation diophantienne).",
+  "pubs.pombos.kw1": "Principe des Tiroirs",
+  "pubs.pombos.kw2": "Combinatoire",
+  "pubs.pombos.kw3": "Vulgarisation Mathématique",
+  "pubs.pombos.note": "Archive historique préservée à partir d'une copie de travail/soumission (sans édition mathématique rétroactive) ; le fichier original comporte des imprécisions de rédaction et de notation (notamment dans l'Application 6) et le site officiel de la RPM présente des instabilités."
 }

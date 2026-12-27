@@ -200,15 +200,17 @@ function renderPublications() {
   list.innerHTML = filtered
     .map((pub) => {
       const badgeClass =
-        pub.type === 'article'
-          ? 'pub-badge-published'
-          : pub.type === 'communication'
-            ? 'pub-badge-communication'
-            : pub.type === 'book'
-              ? 'pub-badge-book'
-              : pub.type === 'thesis'
-                ? 'pub-badge-thesis'
-                : 'pub-badge-submitted';
+        pub.statusKey === 'pubs.status.archive'
+          ? 'pub-badge-archive'
+          : pub.type === 'article'
+            ? 'pub-badge-published'
+            : pub.type === 'communication'
+              ? 'pub-badge-communication'
+              : pub.type === 'book'
+                ? 'pub-badge-book'
+                : pub.type === 'thesis'
+                  ? 'pub-badge-thesis'
+                  : 'pub-badge-submitted';
 
       const statusText = i18n.t(pub.statusKey);
       const dateText = pub.dateLabelKey

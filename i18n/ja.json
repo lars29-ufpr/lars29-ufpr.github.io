@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "修士論文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）",
   "pubs.openReference": "参照ページを見る",
   "pubs.phd2003.summary": "応用数学博士論文（IMECC / UNICAMP）。全文の閲覧は Unicamp リポジトリ / LibDigi の稼働状況に依存します（冊子体は保存済み、ローカルでの電子化なし）。",
-  "pubs.filter.communication": "研究ノート・発表",
+  "pubs.filter.communication": "研究ノート・アーカイブ",
   "pubs.status.communication": "拡張アブストラクト・研究ノート",
   "pubs.date.pendingConfirmation": "年・会議確認中",
   "pubs.keywordsLabel": "キーワード",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "個体群動態",
   "pubs.bobko.kw2": "進行波",
   "pubs.bobko.kw3": "害虫防除",
-  "pubs.bobko.note": "注記：発表年および学会・イベント名については資料による確認を継続中です。"
+  "pubs.bobko.note": "注記：発表年および学会・イベント名については資料による確認を継続中です。",
+  "pubs.status.archive": "歴史アーカイブ・解説",
+  "pubs.pombos.venue": "学部卒業論文（TCC）由来解説テキスト · UFPR 数学科",
+  "pubs.pombos.affiliation": "パラナ連邦大学（UFPR）数学科 — 数学教育課程卒業論文（TCC、クリチバ、2014年）に基づく解説テキスト。",
+  "pubs.pombos.summary": "UFPRの学部卒業論文（2014年）に基づく組合せ論の解説テキスト。鳩の巣原理の非自明な6つの応用（可逆データ圧縮、市外局番、チェス盤とドミノ敷き詰め、数論、空間幾何、ディオファントス近似）を紹介。",
+  "pubs.pombos.kw1": "鳩の巣原理",
+  "pubs.pombos.kw2": "組合せ論",
+  "pubs.pombos.kw3": "数学普及・解説",
+  "pubs.pombos.note": "作業版・投稿時コピーからそのまま保存した歴史的記録です（遡及的な数学的修正なし）。原ファイルには文章および記法上の不正確さ（特に応用6）が含まれており、RPM公式サイトにも不安定性が見られます。"
 }

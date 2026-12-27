@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "Disertación de Maestría (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Ver Referencia",
   "pubs.phd2003.summary": "Tesis de Doctorado en Matemática Aplicada (IMECC / UNICAMP). El texto completo está sujeto a la disponibilidad del repositorio/LibDigi de la Unicamp (ejemplar físico preservado, sin digitalización local).",
-  "pubs.filter.communication": "Comunicaciones",
+  "pubs.filter.communication": "Comunicaciones y Archivo",
   "pubs.status.communication": "Resumen extendido / Comunicación",
   "pubs.date.pendingConfirmation": "Año/evento por confirmar",
   "pubs.keywordsLabel": "Palabras clave",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "Dinámica de Poblaciones",
   "pubs.bobko.kw2": "Ondas Viajeras",
   "pubs.bobko.kw3": "Control de Plagas",
-  "pubs.bobko.note": "Nota: el año y el evento de publicación aún esperan confirmación documental."
+  "pubs.bobko.note": "Nota: el año y el evento de publicación aún esperan confirmación documental.",
+  "pubs.status.archive": "Archivo histórico / Divulgación",
+  "pubs.pombos.venue": "Texto de divulgación derivado de TCC · Matemática, UFPR",
+  "pubs.pombos.affiliation": "Departamento de Matemática, Universidad Federal de Paraná (UFPR) — texto derivado del trabajo de fin de grado (TCC) en Matemática (Curitiba, 2014).",
+  "pubs.pombos.summary": "Texto de divulgación y enseñanza de Análisis Combinatorio derivado del TCC de la UFPR (2014), que presenta seis aplicaciones no triviales del Principio del Palomar (compresión sin pérdida, códigos telefónicos, tablero de ajedrez y fichas de dominó, teoría de números, geometría espacial y aproximación diofántica).",
+  "pubs.pombos.kw1": "Principio del Palomar",
+  "pubs.pombos.kw2": "Análisis Combinatorio",
+  "pubs.pombos.kw3": "Divulgación Matemática",
+  "pubs.pombos.note": "Registro histórico preservado a partir de una copia de trabajo/envío (sin edición matemática retroactiva); el archivo original contiene imprecisiones de redacción y notación (especialmente en la Aplicación 6) y el sitio oficial de la RPM presenta inestabilidad."
 }

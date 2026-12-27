@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "Tesi di Master (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Vedi Riferimento",
   "pubs.phd2003.summary": "Tesi di Dottorato in Matematica Applicata (IMECC / UNICAMP). Il testo completo è soggetto alla disponibilità del repository/LibDigi di Unicamp (copia fisica conservata, senza digitalizzazione locale).",
-  "pubs.filter.communication": "Comunicazioni",
+  "pubs.filter.communication": "Comunicazioni e Archivio",
   "pubs.status.communication": "Riassunto esteso / Comunicazione",
   "pubs.date.pendingConfirmation": "Anno/evento da confermare",
   "pubs.keywordsLabel": "Parole chiave",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "Dinamica delle Popolazioni",
   "pubs.bobko.kw2": "Onde Viaggianti",
   "pubs.bobko.kw3": "Controllo dei Parassiti",
-  "pubs.bobko.note": "Nota: anno ed evento di pubblicazione sono ancora in attesa di conferma documentale."
+  "pubs.bobko.note": "Nota: anno ed evento di pubblicazione sono ancora in attesa di conferma documentale.",
+  "pubs.status.archive": "Archivio storico / Divulgazione",
+  "pubs.pombos.venue": "Testo divulgativo derivato da tesi triennale (TCC) · Matematica, UFPR",
+  "pubs.pombos.affiliation": "Dipartimento di Matematica, Università Federale del Paraná (UFPR) — testo derivato dalla tesi di laurea (TCC) in Matematica (Curitiba, 2014).",
+  "pubs.pombos.summary": "Testo divulgativo di calcolo combinatorio derivato dalla tesi di laurea presso la UFPR (2014), con sei applicazioni non banali del Principio dei Cassetti (compressione senza perdita, prefissi telefonici, tassellazione di una scacchiera mutilata, teoria dei numeri, geometria spaziale e approssimazione diofantea).",
+  "pubs.pombos.kw1": "Principio dei Cassetti",
+  "pubs.pombos.kw2": "Calcolo Combinatorio",
+  "pubs.pombos.kw3": "Divulgazione Matematica",
+  "pubs.pombos.note": "Documento storico preservato da una copia di lavoro/sottomissione (senza modifiche matematiche retroattive); il file originale contiene imprecisioni redazionali e di notazione (in particolare nell'Applicazione 6) e il sito ufficiale della RPM presenta instabilità."
 }

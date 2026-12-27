@@ -149,7 +149,7 @@
   "about.t1.dissertationLink": "Masterarbeit (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Referenz ansehen",
   "pubs.phd2003.summary": "Doktorarbeit in Angewandter Mathematik (IMECC / UNICAMP). Der Volltext unterliegt der Verfügbarkeit im Repositorium/LibDigi der Unicamp (gedrucktes Exemplar erhalten, keine lokale Digitalisierung).",
-  "pubs.filter.communication": "Kurzbeiträge",
+  "pubs.filter.communication": "Kurzbeiträge & Archiv",
   "pubs.status.communication": "Erweiterte Zusammenfassung / Mitteilung",
   "pubs.date.pendingConfirmation": "Jahr/Veranstaltung ausstehend",
   "pubs.keywordsLabel": "Schlüsselwörter",
@@ -159,5 +159,13 @@
   "pubs.bobko.kw1": "Populationsdynamik",
   "pubs.bobko.kw2": "Wanderwellen",
   "pubs.bobko.kw3": "Schädlingsbekämpfung",
-  "pubs.bobko.note": "Hinweis: Publikationsjahr und Veranstaltung stehen noch unter dokumentarischem Vorbehalt."
+  "pubs.bobko.note": "Hinweis: Publikationsjahr und Veranstaltung stehen noch unter dokumentarischem Vorbehalt.",
+  "pubs.status.archive": "Historisches Archiv / Vermittlung",
+  "pubs.pombos.venue": "Einführungstext aus Abschlussarbeit (TCC) · Mathematik, UFPR",
+  "pubs.pombos.affiliation": "Fachbereich Mathematik, Bundesuniversität Paraná (UFPR) — Text abgeleitet aus der Bachelorarbeit (TCC) im Fach Mathematik (Curitiba, 2014).",
+  "pubs.pombos.summary": "Mathematischer Vermittlungstext zur Kombinatorik aus einer Abschlussarbeit an der UFPR (2014) mit sechs nichttrivialen Anwendungen des Schubfachprinzips (verlustfreie Datenkompression, Telefonvorwahlen, Schachbrett-Domino-Überdeckung, Zahlentheorie, Raumgeometrie und diophantische Approximation).",
+  "pubs.pombos.kw1": "Schubfachprinzip",
+  "pubs.pombos.kw2": "Kombinatorik",
+  "pubs.pombos.kw3": "Mathematikvermittlung",
+  "pubs.pombos.note": "Historisches Dokument, unverändert aus einer Arbeits-/Einreichungskopie bewahrt (ohne nachträgliche mathematische Bearbeitung); die Originaldatei enthält sprachliche und notatorische Ungenauigkeiten (insbesondere in Anwendung 6), und die offizielle RPM-Website ist instabil."
 }

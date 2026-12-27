@@ -914,6 +914,11 @@ select {
   background: rgba(45, 212, 191, 0.12);
 }
 
+.pub-badge-archive {
+  color: #fdba74;
+  background: rgba(251, 146, 60, 0.12);
+}
+
 .pub-venue {
   color: var(--text-primary);
   font-weight: 500;
