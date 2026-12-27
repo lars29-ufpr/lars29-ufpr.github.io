@@ -146,5 +146,7 @@
   "pubs.status.dissertation": "Mémoire de Master",
   "pubs.openPdf": "Ouvrir le PDF",
   "pubs.stefan1999.summary": "Mémoire de Master en Mathématiques Appliquées à l'Universidade Estadual de Campinas (UNICAMP) — IMECC, dirigé par le Prof. Dr. José Luiz Boldrini, avec un financement CAPES. PDF/A consultable (76 pages) disponible directement dans ce dépôt, avec copie officielle archivée dans le dépôt institutionnel de l'Unicamp.",
-  "about.t1.dissertationLink": "Mémoire de Master (1999) : Problema de Stefan de uma fase: o caso unidimensional (PDF)"
+  "about.t1.dissertationLink": "Mémoire de Master (1999) : Problema de Stefan de uma fase: o caso unidimensional (PDF)",
+  "pubs.openReference": "Voir la Référence",
+  "pubs.phd2003.summary": "Thèse de Doctorat en Mathématiques Appliquées (IMECC / UNICAMP). L'accès au texte intégral dépend de la disponibilité du dépôt/LibDigi de l'Unicamp (exemplaire physique conservé, sans numérisation locale)."
 }

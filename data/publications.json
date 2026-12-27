@@ -163,13 +163,15 @@
       "year": 2003,
       "date": "2003",
       "statusKey": "pubs.status.thesis",
-      "venue": "Universidade Estadual de Campinas, Instituto de Matemática, Estatística e Computação Científica",
-      "details": "Tese (Doutorado em Matemática Aplicada) · Campinas, SP",
+      "venue": "IMECC / UNICAMP",
+      "details": "Doutorado em Matemática Aplicada · Campinas, SP",
       "title": "Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos",
       "authors": "Luiz Antonio Ribeiro de Santana",
       "doi": "",
-      "url": "",
-      "bibtex": "@phdthesis{Santana2003,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Algumas considera{\\c{c}}{\\~o}es te{\\'o}ricas sobre a persist{\\^e}ncia de esp{\\'e}cies em meios heterog{\\^e}neos},\n  school  = {Universidade Estadual de Campinas, Instituto de Matem{\\'a}tica, Estat{\\'i}stica e Computa{\\c{c}}{\\~a}o Cient{\\'i}fica},\n  year    = {2003},\n  address = {Campinas, SP},\n  type    = {Tese (Doutorado em Matem{\\'a}tica Aplicada)}\n}"
+      "url": "https://www.ime.unicamp.br/pos-graduacao/algumas-consideracoes-teoricas-sobre-persistencia-especies-meios-heterogeneos",
+      "openLabelKey": "pubs.openReference",
+      "summaryKey": "pubs.phd2003.summary",
+      "bibtex": "@phdthesis{Santana2003,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Algumas considera{\\c{c}}{\\~o}es te{\\'o}ricas sobre a persist{\\^e}ncia de esp{\\'e}cies em meios heterog{\\^e}neos},\n  school  = {Universidade Estadual de Campinas, Instituto de Matem{\\'a}tica, Estat{\\'i}stica e Computa{\\c{c}}{\\~a}o Cient{\\'i}fica (IMECC/UNICAMP)},\n  year    = {2003},\n  address = {Campinas, SP},\n  type    = {Tese (Doutorado em Matem{\\'a}tica Aplicada)},\n  url     = {https://www.ime.unicamp.br/pos-graduacao/algumas-consideracoes-teoricas-sobre-persistencia-especies-meios-heterogeneos}\n}"
     },
     {
       "id": "santana-1999-dissertacao-stefan",

@@ -146,5 +146,7 @@
   "pubs.status.dissertation": "硕士学位论文",
   "pubs.openPdf": "打开 PDF",
   "pubs.stefan1999.summary": "巴西坎皮纳斯州立大学（UNICAMP）数学、统计与科学计算研究所（IMECC）应用数学硕士学位论文，导师为 Prof. Dr. José Luiz Boldrini，获 CAPES 资助。本仓库直接提供可检索的 76 页 PDF/A 全文，官方馆藏记录收录于 Unicamp 机构知识库。",
-  "about.t1.dissertationLink": "硕士学位论文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）"
+  "about.t1.dissertationLink": "硕士学位论文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）",
+  "pubs.openReference": "查看记录",
+  "pubs.phd2003.summary": "应用数学博士论文（IMECC / UNICAMP）。全文获取取决于 Unicamp 机构知识库 / LibDigi 的可用性（纸质本已保存，暂无本地数字化版本）。"
 }

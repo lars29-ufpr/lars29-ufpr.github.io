@@ -146,5 +146,7 @@
   "pubs.status.dissertation": "Master's Dissertation",
   "pubs.openPdf": "Open PDF",
   "pubs.stefan1999.summary": "M.S. dissertation in Applied Mathematics at Universidade Estadual de Campinas (UNICAMP) — IMECC, advised by Prof. Dr. José Luiz Boldrini, with CAPES funding. Searchable PDF/A (76 pages) available directly in this repository, with the official record archived in the Unicamp Institutional Repository.",
-  "about.t1.dissertationLink": "Master's Dissertation (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)"
+  "about.t1.dissertationLink": "Master's Dissertation (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
+  "pubs.openReference": "View Reference",
+  "pubs.phd2003.summary": "Ph.D. thesis in Applied Mathematics (IMECC / UNICAMP). Full-text access is subject to the availability of Unicamp's repository/LibDigi (physical copy preserved, with no local digitization)."
 }
