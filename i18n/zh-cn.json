@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "种群动力学",
   "pubs.bobko.kw2": "行波",
   "pubs.bobko.kw3": "害虫防治",
-  "pubs.bobko.note": "说明：发表年份与学术会议信息尚待文献进一步核实。",
+  "pubs.bobko.note": "已在 XIV CLAB – IX ELAEM 会议论文集（2007年，第69页，以 Nara Bobko 署名编目）中核实；单独摘要 PDF（IMECC-UNICAMP）记载了与 Luiz Antonio Ribeiro de Santana 的合著信息。",
   "pubs.status.archive": "历史档案 / 科普短文",
   "pubs.pombos.venue": "源自本科毕业论文（TCC）的科普文本 · UFPR 数学系",
   "pubs.pombos.affiliation": "巴拉那联邦大学（UFPR）数学系 — 源自数学本科毕业论文（TCC，库里蒂巴，2014年）。",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "抽屉原理",
   "pubs.pombos.kw2": "组合数学",
   "pubs.pombos.kw3": "数学科普",
-  "pubs.pombos.note": "本文件作为历史档案保留自工作稿/投稿副本（未进行事后数学修订）；原始文档存在文字与记号上的不精确之处（尤其是应用 6），且 RPM 官方网站存在访问不稳定的情况。"
+  "pubs.pombos.note": "本文件作为历史档案保留自工作稿/投稿副本（未进行事后数学修订）；原始文档存在文字与记号上的不精确之处（尤其是应用 6），且 RPM 官方网站存在访问不稳定的情况。",
+  "pubs.openProceedingsPdf": "论文集 (PDF)",
+  "pubs.openAbstractPdf": "摘要 (PDF)"
 }

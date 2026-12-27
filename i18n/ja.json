@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "個体群動態",
   "pubs.bobko.kw2": "進行波",
   "pubs.bobko.kw3": "害虫防除",
-  "pubs.bobko.note": "注記：発表年および学会・イベント名については資料による確認を継続中です。",
+  "pubs.bobko.note": "XIV CLAB – IX ELAEM 予稿集（2007年、p. 69、Nara Bobko 名義で収録）にて確認済み。個別の要旨 PDF（IMECC-UNICAMP）には Luiz Antonio Ribeiro de Santana との共著が記載されています。",
   "pubs.status.archive": "歴史アーカイブ・解説",
   "pubs.pombos.venue": "学部卒業論文（TCC）由来解説テキスト · UFPR 数学科",
   "pubs.pombos.affiliation": "パラナ連邦大学（UFPR）数学科 — 数学教育課程卒業論文（TCC、クリチバ、2014年）に基づく解説テキスト。",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "鳩の巣原理",
   "pubs.pombos.kw2": "組合せ論",
   "pubs.pombos.kw3": "数学普及・解説",
-  "pubs.pombos.note": "作業版・投稿時コピーからそのまま保存した歴史的記録です（遡及的な数学的修正なし）。原ファイルには文章および記法上の不正確さ（特に応用6）が含まれており、RPM公式サイトにも不安定性が見られます。"
+  "pubs.pombos.note": "作業版・投稿時コピーからそのまま保存した歴史的記録です（遡及的な数学的修正なし）。原ファイルには文章および記法上の不正確さ（特に応用6）が含まれており、RPM公式サイトにも不安定性が見られます。",
+  "pubs.openProceedingsPdf": "予稿集 (PDF)",
+  "pubs.openAbstractPdf": "要旨 (PDF)"
 }

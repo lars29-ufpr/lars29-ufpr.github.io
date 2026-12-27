@@ -241,6 +241,12 @@ function renderPublications() {
         ? `<a href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${isPdfLink ? `${getSvgIcon('file')} ` : ''}${escapeHtml(openLabel)} ${getSvgIcon('external')}</a>`
         : '';
 
+      const isSecondaryPdf = typeof pub.secondaryUrl === 'string' && /\.pdf($|\?)/i.test(pub.secondaryUrl.trim());
+      const secondaryLabel = i18n.t(pub.secondaryOpenLabelKey || (isSecondaryPdf ? 'pubs.openPdf' : 'pubs.openReference'));
+      const secondaryBtn = isConfiguredUrl(pub.secondaryUrl)
+        ? `<a href="${escapeHtml(pub.secondaryUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">${isSecondaryPdf ? `${getSvgIcon('file')} ` : ''}${escapeHtml(secondaryLabel)} ${getSvgIcon('external')}</a>`
+        : '';
+
       const bibId = `bib-${pub.id}`;
 
       return `
@@ -260,6 +266,7 @@ function renderPublications() {
             <div>${doiHtml}</div>
             <div class="pub-actions">
               ${openBtn}
+              ${secondaryBtn}
               <button type="button" class="btn btn-secondary btn-sm" data-copy-bib="${escapeHtml(pub.id)}">
                 ${getSvgIcon('copy')}
                 <span>${escapeHtml(i18n.t('pubs.copyBib'))}</span>

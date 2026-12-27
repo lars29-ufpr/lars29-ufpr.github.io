@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Populationsdynamik",
   "pubs.bobko.kw2": "Wanderwellen",
   "pubs.bobko.kw3": "Schädlingsbekämpfung",
-  "pubs.bobko.note": "Hinweis: Publikationsjahr und Veranstaltung stehen noch unter dokumentarischem Vorbehalt.",
+  "pubs.bobko.note": "Bestätigter Eintrag im Tagungsband des XIV CLAB – IX ELAEM (2007, S. 69, katalogisiert unter Nara Bobko); das einzelne Abstract-PDF (IMECC-UNICAMP) führt die Koautorschaft mit Luiz Antonio Ribeiro de Santana auf.",
   "pubs.status.archive": "Historisches Archiv / Vermittlung",
   "pubs.pombos.venue": "Einführungstext aus Abschlussarbeit (TCC) · Mathematik, UFPR",
   "pubs.pombos.affiliation": "Fachbereich Mathematik, Bundesuniversität Paraná (UFPR) — Text abgeleitet aus der Bachelorarbeit (TCC) im Fach Mathematik (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Schubfachprinzip",
   "pubs.pombos.kw2": "Kombinatorik",
   "pubs.pombos.kw3": "Mathematikvermittlung",
-  "pubs.pombos.note": "Historisches Dokument, unverändert aus einer Arbeits-/Einreichungskopie bewahrt (ohne nachträgliche mathematische Bearbeitung); die Originaldatei enthält sprachliche und notatorische Ungenauigkeiten (insbesondere in Anwendung 6), und die offizielle RPM-Website ist instabil."
+  "pubs.pombos.note": "Historisches Dokument, unverändert aus einer Arbeits-/Einreichungskopie bewahrt (ohne nachträgliche mathematische Bearbeitung); die Originaldatei enthält sprachliche und notatorische Ungenauigkeiten (insbesondere in Anwendung 6), und die offizielle RPM-Website ist instabil.",
+  "pubs.openProceedingsPdf": "Tagungsband (PDF)",
+  "pubs.openAbstractPdf": "Abstract (PDF)"
 }

@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Dinàmica de Poblacions",
   "pubs.bobko.kw2": "Ones Viatgeres",
   "pubs.bobko.kw3": "Control de Plagues",
-  "pubs.bobko.note": "Nota: l'any i l'esdeveniment de publicació encara estan pendents de confirmació documental.",
+  "pubs.bobko.note": "Registre confirmat a les Actes del XIV CLAB – IX ELAEM (2007, p. 69, catalogat sota Nara Bobko); el resum individual en PDF (IMECC-UNICAMP) recull la coautoria amb Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Arxiu històric / Divulgació",
   "pubs.pombos.venue": "Text de divulgació derivat de TFG (TCC) · Matemàtica, UFPR",
   "pubs.pombos.affiliation": "Departament de Matemàtica, Universitat Federal de Paraná (UFPR) — text derivat del treball de fi de grau (TCC) en Matemàtica (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Principi del Colomar",
   "pubs.pombos.kw2": "Combinatòria",
   "pubs.pombos.kw3": "Divulgació Matemàtica",
-  "pubs.pombos.note": "Registre històric preservat a partir d'una còpia de treball/enviament (sense edició matemàtica retroactiva); l'arxiu original conté imprecisions de redacció i notació (especialment a l'Aplicació 6) i el lloc web oficial de la RPM presenta inestabilitat."
+  "pubs.pombos.note": "Registre històric preservat a partir d'una còpia de treball/enviament (sense edició matemàtica retroactiva); l'arxiu original conté imprecisions de redacció i notació (especialment a l'Aplicació 6) i el lloc web oficial de la RPM presenta inestabilitat.",
+  "pubs.openProceedingsPdf": "Actes (PDF)",
+  "pubs.openAbstractPdf": "Resum (PDF)"
 }

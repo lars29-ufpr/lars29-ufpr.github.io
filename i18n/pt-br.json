@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Dinâmica de Populações",
   "pubs.bobko.kw2": "Ondas Viajantes",
   "pubs.bobko.kw3": "Controle de Pragas",
-  "pubs.bobko.note": "Nota: ano e evento de publicação ainda aguardam confirmação documental.",
+  "pubs.bobko.note": "Registro confirmado nos Anais do XIV CLAB – IX ELAEM (2007, p. 69, catalogado sob Nara Bobko); o resumo individual em PDF (IMECC-UNICAMP) registra a coautoria com Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Acervo histórico / Divulgação",
   "pubs.pombos.venue": "Texto de divulgação derivado de TCC · Matemática, UFPR",
   "pubs.pombos.affiliation": "Departamento de Matemática, Universidade Federal do Paraná (UFPR) — texto derivado do TCC de Licenciatura em Matemática (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Princípio da Casa dos Pombos",
   "pubs.pombos.kw2": "Análise Combinatória",
   "pubs.pombos.kw3": "Divulgação Matemática",
-  "pubs.pombos.note": "Registro histórico preservado a partir de cópia de trabalho/submissão (sem edição matemática retroativa); o arquivo original contém imprecisões de redação e notação (notadamente na Aplicação 6) e o site oficial da RPM apresenta instabilidade."
+  "pubs.pombos.note": "Registro histórico preservado a partir de cópia de trabalho/submissão (sem edição matemática retroativa); o arquivo original contém imprecisões de redação e notação (notadamente na Aplicação 6) e o site oficial da RPM apresenta instabilidade.",
+  "pubs.openProceedingsPdf": "Anais (PDF)",
+  "pubs.openAbstractPdf": "Resumo (PDF)"
 }

@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Population Dynamics",
   "pubs.bobko.kw2": "Traveling Waves",
   "pubs.bobko.kw3": "Pest Control",
-  "pubs.bobko.note": "Note: publication year and venue are still awaiting documentary confirmation.",
+  "pubs.bobko.note": "Confirmed record in the Proceedings of XIV CLAB – IX ELAEM (2007, p. 69, cataloged under Nara Bobko); the individual abstract PDF (IMECC-UNICAMP) records co-authorship with Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Historical Archive / Outreach",
   "pubs.pombos.venue": "Expository text derived from B.S. Thesis (TCC) · Mathematics, UFPR",
   "pubs.pombos.affiliation": "Department of Mathematics, Federal University of Paraná (UFPR) — text derived from the undergraduate Mathematics senior thesis (TCC, Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Pigeonhole Principle",
   "pubs.pombos.kw2": "Combinatorics",
   "pubs.pombos.kw3": "Mathematical Outreach",
-  "pubs.pombos.note": "Historical record preserved from a working/submission copy (without retroactive mathematical editing); the original file contains wording and notation inaccuracies (notably in Application 6), and the official RPM website experiences instability."
+  "pubs.pombos.note": "Historical record preserved from a working/submission copy (without retroactive mathematical editing); the original file contains wording and notation inaccuracies (notably in Application 6), and the official RPM website experiences instability.",
+  "pubs.openProceedingsPdf": "Proceedings (PDF)",
+  "pubs.openAbstractPdf": "Abstract (PDF)"
 }

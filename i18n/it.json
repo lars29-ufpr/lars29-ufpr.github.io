@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Dinamica delle Popolazioni",
   "pubs.bobko.kw2": "Onde Viaggianti",
   "pubs.bobko.kw3": "Controllo dei Parassiti",
-  "pubs.bobko.note": "Nota: anno ed evento di pubblicazione sono ancora in attesa di conferma documentale.",
+  "pubs.bobko.note": "Riferimento confermato negli Atti del XIV CLAB – IX ELAEM (2007, p. 69, catalogato sotto Nara Bobko); il riassunto individuale in PDF (IMECC-UNICAMP) riporta la coautoria con Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Archivio storico / Divulgazione",
   "pubs.pombos.venue": "Testo divulgativo derivato da tesi triennale (TCC) · Matematica, UFPR",
   "pubs.pombos.affiliation": "Dipartimento di Matematica, Università Federale del Paraná (UFPR) — testo derivato dalla tesi di laurea (TCC) in Matematica (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Principio dei Cassetti",
   "pubs.pombos.kw2": "Calcolo Combinatorio",
   "pubs.pombos.kw3": "Divulgazione Matematica",
-  "pubs.pombos.note": "Documento storico preservato da una copia di lavoro/sottomissione (senza modifiche matematiche retroattive); il file originale contiene imprecisioni redazionali e di notazione (in particolare nell'Applicazione 6) e il sito ufficiale della RPM presenta instabilità."
+  "pubs.pombos.note": "Documento storico preservato da una copia di lavoro/sottomissione (senza modifiche matematiche retroattive); il file originale contiene imprecisioni redazionali e di notazione (in particolare nell'Applicazione 6) e il sito ufficiale della RPM presenta instabilità.",
+  "pubs.openProceedingsPdf": "Atti (PDF)",
+  "pubs.openAbstractPdf": "Riassunto (PDF)"
 }

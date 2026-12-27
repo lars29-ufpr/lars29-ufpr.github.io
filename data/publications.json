@@ -123,13 +123,12 @@
     {
       "id": "bobko-santana-insetos-estereis",
       "type": "communication",
-      "year": null,
-      "date": "",
-      "dateLabelKey": "pubs.date.pendingConfirmation",
+      "year": 2007,
+      "date": "2007",
       "statusKey": "pubs.status.communication",
-      "venueKey": "pubs.bobko.venue",
-      "details": "",
-      "title": "Alguns Aspectos das Dinâmicas Vital e de Propagação de Insetos Introduzindo Indivíduos Estéreis",
+      "venue": "Anais do Congresso da Sociedade Latino Americana de Biologia Matemática (XIV CLAB – IX ELAEM)",
+      "details": "p. 69 · IMECC-UNICAMP / UFABC · Campinas, SP",
+      "title": "Alguns aspectos das dinâmicas vital e de propagação de insetos introduzindo indivíduos estéreis",
       "authors": "Nara Bobko; Luiz Antonio Ribeiro de Santana",
       "affiliationKey": "pubs.bobko.affiliation",
       "keywordsKeys": [
@@ -138,11 +137,13 @@
         "pubs.bobko.kw3"
       ],
       "doi": "",
-      "url": "https://www.ime.unicamp.br/~biomat/res/nara_r.pdf",
-      "openLabelKey": "pubs.openPdf",
+      "url": "https://www.ime.unicamp.br/~biomat/anais.pdf",
+      "openLabelKey": "pubs.openProceedingsPdf",
+      "secondaryUrl": "https://www.ime.unicamp.br/~biomat/res/nara_r.pdf",
+      "secondaryOpenLabelKey": "pubs.openAbstractPdf",
       "summaryKey": "pubs.bobko.summary",
       "noteKey": "pubs.bobko.note",
-      "bibtex": "@misc{BobkoSantanaInsetosEstereis,\n  author       = {Bobko, Nara and Ribeiro de Santana, Luiz Antonio},\n  title        = {Alguns Aspectos das Din{\\^a}micas Vital e de Propaga{\\c{c}}{\\~a}o de Insetos Introduzindo Indiv{\\'\\i}duos Est{\\'e}reis},\n  howpublished = {Resumo expandido / nota de pesquisa (Departamento de Matem{\\'a}tica, UFPR; PET -- Matem{\\'a}tica -- UFPR)},\n  keywords     = {Din{\\^a}mica de Popula{\\c{c}}{\\~o}es, Ondas Viajantes, Controle de Pragas},\n  note         = {Ano e evento de publica{\\c{c}}{\\~a}o aguardando confirma{\\c{c}}{\\~a}o documental. Refer{\\^e}ncia base: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002.},\n  url          = {https://www.ime.unicamp.br/~biomat/res/nara_r.pdf}\n}"
+      "bibtex": "@inproceedings{Bobko2007CLAB,\n  author    = {Bobko, Nara},\n  title     = {Alguns aspectos das din{\\^a}micas vital e de propaga{\\c{c}}{\\~a}o de insetos introduzindo indiv{\\'\\i}duos est{\\'e}reis},\n  booktitle = {Anais do Congresso da Sociedade Latino Americana de Biologia Matem{\\'a}tica (XIV CLAB -- IX ELAEM)},\n  year      = {2007},\n  pages     = {69},\n  address   = {Campinas, SP},\n  publisher = {IMECC-UNICAMP / UFABC},\n  url       = {http://www.ime.unicamp.br/~biomat/anais.pdf}\n}"
     },
     {
       "id": "amrx-2005-multiscale-methods-striped-patterns",

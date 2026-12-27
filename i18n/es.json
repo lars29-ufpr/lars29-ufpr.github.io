@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Dinámica de Poblaciones",
   "pubs.bobko.kw2": "Ondas Viajeras",
   "pubs.bobko.kw3": "Control de Plagas",
-  "pubs.bobko.note": "Nota: el año y el evento de publicación aún esperan confirmación documental.",
+  "pubs.bobko.note": "Registro confirmado en las Actas del XIV CLAB – IX ELAEM (2007, p. 69, catalogado bajo Nara Bobko); el resumen individual en PDF (IMECC-UNICAMP) registra la coautoría con Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Archivo histórico / Divulgación",
   "pubs.pombos.venue": "Texto de divulgación derivado de TCC · Matemática, UFPR",
   "pubs.pombos.affiliation": "Departamento de Matemática, Universidad Federal de Paraná (UFPR) — texto derivado del trabajo de fin de grado (TCC) en Matemática (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Principio del Palomar",
   "pubs.pombos.kw2": "Análisis Combinatorio",
   "pubs.pombos.kw3": "Divulgación Matemática",
-  "pubs.pombos.note": "Registro histórico preservado a partir de una copia de trabajo/envío (sin edición matemática retroactiva); el archivo original contiene imprecisiones de redacción y notación (especialmente en la Aplicación 6) y el sitio oficial de la RPM presenta inestabilidad."
+  "pubs.pombos.note": "Registro histórico preservado a partir de una copia de trabajo/envío (sin edición matemática retroactiva); el archivo original contiene imprecisiones de redacción y notación (especialmente en la Aplicación 6) y el sitio oficial de la RPM presenta inestabilidad.",
+  "pubs.openProceedingsPdf": "Actas (PDF)",
+  "pubs.openAbstractPdf": "Resumen (PDF)"
 }

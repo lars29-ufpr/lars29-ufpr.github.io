@@ -159,7 +159,7 @@
   "pubs.bobko.kw1": "Dynamique des Populations",
   "pubs.bobko.kw2": "Ondes Progressives",
   "pubs.bobko.kw3": "Lutte contre les Ravageurs",
-  "pubs.bobko.note": "Note : l'année et le colloque de publication restent en attente de confirmation documentaire.",
+  "pubs.bobko.note": "Référence confirmée dans les Actes du XIV CLAB – IX ELAEM (2007, p. 69, cataloguée sous Nara Bobko) ; le résumé individuel en PDF (IMECC-UNICAMP) mentionne la co-signature avec Luiz Antonio Ribeiro de Santana.",
   "pubs.status.archive": "Archive historique / Vulgarisation",
   "pubs.pombos.venue": "Texte de vulgarisation issu d'un mémoire de licence (TCC) · Mathématiques, UFPR",
   "pubs.pombos.affiliation": "Département de Mathématiques, Université Fédérale du Paraná (UFPR) — texte issu du mémoire de fin d'études de licence en Mathématiques (Curitiba, 2014).",
@@ -167,5 +167,7 @@
   "pubs.pombos.kw1": "Principe des Tiroirs",
   "pubs.pombos.kw2": "Combinatoire",
   "pubs.pombos.kw3": "Vulgarisation Mathématique",
-  "pubs.pombos.note": "Archive historique préservée à partir d'une copie de travail/soumission (sans édition mathématique rétroactive) ; le fichier original comporte des imprécisions de rédaction et de notation (notamment dans l'Application 6) et le site officiel de la RPM présente des instabilités."
+  "pubs.pombos.note": "Archive historique préservée à partir d'une copie de travail/soumission (sans édition mathématique rétroactive) ; le fichier original comporte des imprécisions de rédaction et de notation (notamment dans l'Application 6) et le site officiel de la RPM présente des instabilités.",
+  "pubs.openProceedingsPdf": "Actes (PDF)",
+  "pubs.openAbstractPdf": "Résumé (PDF)"
 }
