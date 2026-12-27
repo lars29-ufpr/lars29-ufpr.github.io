@@ -15,7 +15,6 @@
       "doi": "10.5642/codee.tijl7487",
       "url": "https://scholarship.claremont.edu/codee/vol20/iss1/6/",
       "doiUrl": "https://doi.org/10.5642/codee.tijl7487",
-      "summaryKey": "pubs.codee.summary",
       "bibtex": "@article{RibeiroDeSantana2026dfieldXpplaneX,\n  author  = {Ribeiro de Santana, Luiz Antonio},\n  title   = {dfieldX and pplaneX: Modern Open-Source Java Tools for Direction Fields and Phase Plane Analysis in ODE Education},\n  journal = {CODEE Journal},\n  year    = {2026},\n  volume  = {20},\n  number  = {1},\n  pages   = {Article 6},\n  doi     = {10.5642/codee.tijl7487},\n  url     = {https://scholarship.claremont.edu/codee/vol20/iss1/6/}\n}"
     },
     {
@@ -32,7 +31,6 @@
       "authors": "Luiz Antonio Ribeiro de Santana",
       "doi": "",
       "url": "",
-      "summaryKey": "pubs.cqd.summary",
       "bibtex": "@unpublished{RibeiroDeSantana2026CQD,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {Manuscrito submetido {\\`a} C.Q.D.},\n  note   = {Submetido {\\`a} C.Q.D. -- Revista Eletr{\\^o}nica Paulista de Matem{\\'a}tica},\n  month  = dec,\n  year   = {2026}\n}"
     },
     {
@@ -48,7 +46,6 @@
       "authors": "Luiz Antonio Ribeiro de Santana, Juliana Ruz",
       "doi": "",
       "url": "",
-      "summaryKey": "pubs.rmu.summary",
       "bibtex": "@unpublished{RibeiroDeSantanaRuz2026Lockwood,\n  author = {Ribeiro de Santana, Luiz Antonio and Ruz, Juliana},\n  title  = {Da identidade de Lockwood aos polin{\\^o}mios de Chebyshev},\n  note   = {Submetido {\\`a} Revista Matem{\\'a}tica Universit{\\'a}ria (RMU)},\n  month  = sep,\n  year   = {2026}\n}"
     },
     {
@@ -102,7 +99,6 @@
       "doi": "",
       "url": "docs/pilato-santana-casa-dos-pombos-acervo.pdf",
       "openLabelKey": "pubs.openPdf",
-      "summaryKey": "pubs.pombos.summary",
       "noteKey": "pubs.pombos.note",
       "bibtex": "@misc{PilatoSantana2014CasaDosPombos,\n  author       = {Pilato, Deborah Baptista and Ribeiro de Santana, Luiz Antonio},\n  title        = {{\\'E} melhor dois pombos numa gaiola, do que um voando sozinho},\n  howpublished = {Acervo hist{\\'o}rico / texto de divulga{\\c{c}}{\\~a}o derivado de TCC (Matem{\\'a}tica, UFPR)},\n  year         = {2014},\n  address      = {Curitiba, PR},\n  note         = {Registro hist{\\'o}rico preservado a partir de c{\\'o}pia de trabalho/submiss{\\~a}o (sem edi{\\c{c}}{\\~a}o matem{\\'a}tica retroativa); o arquivo original cont{\\'e}m imprecis{\\~o}es de reda{\\c{c}}{\\~a}o e nota{\\c{c}}{\\~a}o (notadamente na Aplica{\\c{c}}{\\~a}o 6) e o site oficial da RPM apresenta instabilidade.},\n  url          = {https://lars29-ufpr.github.io/docs/pilato-santana-casa-dos-pombos-acervo.pdf}\n}"
     },
@@ -141,7 +137,6 @@
       "openLabelKey": "pubs.openProceedingsPdf",
       "secondaryUrl": "https://www.ime.unicamp.br/~biomat/res/nara_r.pdf",
       "secondaryOpenLabelKey": "pubs.openAbstractPdf",
-      "summaryKey": "pubs.bobko.summary",
       "noteKey": "pubs.bobko.note",
       "bibtex": "@inproceedings{Bobko2007CLAB,\n  author    = {Bobko, Nara},\n  title     = {Alguns aspectos das din{\\^a}micas vital e de propaga{\\c{c}}{\\~a}o de insetos introduzindo indiv{\\'\\i}duos est{\\'e}reis},\n  booktitle = {Anais do Congresso da Sociedade Latino Americana de Biologia Matem{\\'a}tica (XIV CLAB -- IX ELAEM)},\n  year      = {2007},\n  pages     = {69},\n  address   = {Campinas, SP},\n  publisher = {IMECC-UNICAMP / UFABC},\n  url       = {http://www.ime.unicamp.br/~biomat/anais.pdf}\n}"
     },
