@@ -75,11 +75,38 @@
   <!-- Sticky Top Navigation -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-mark" href="#inicio">
-        <img src="./assets/favicon.svg" alt="" width="28" height="28" />
-        <span>Luiz A. R. de Santana</span>
-        <span class="brand-sub">DMAT · UFPR</span>
-      </a>
+      <div class="brand-group">
+        <a class="brand-mark" href="#inicio">
+          <img src="./assets/favicon.svg" alt="" width="28" height="28" />
+          <span>Luiz A. R. de Santana</span>
+        </a>
+        <div class="brand-institutions" aria-label="Links institucionais DMAT e UFPR" data-i18n-aria="nav.instAria">
+          <a
+            class="brand-inst-link"
+            href="https://mat.ufpr.br/departamento/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Departamento de Matemática — UFPR (DMAT)"
+            aria-label="Departamento de Matemática — UFPR (DMAT)"
+            data-i18n-title="nav.dmatTitle"
+            data-i18n-aria="nav.dmatTitle"
+          >
+            <img src="./assets/dmat-logo.png" alt="DMAT - UFPR" width="19" height="22" />
+          </a>
+          <a
+            class="brand-inst-link"
+            href="https://ufpr.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Universidade Federal do Paraná (UFPR)"
+            aria-label="Universidade Federal do Paraná (UFPR)"
+            data-i18n-title="nav.ufprTitle"
+            data-i18n-aria="nav.ufprTitle"
+          >
+            <img src="./assets/ufpr-logo.png" alt="UFPR" width="34" height="22" />
+          </a>
+        </div>
+      </div>
 
       <nav id="main-nav" class="main-nav" aria-label="Main navigation">
         <a href="#softwares" data-i18n="nav.software">Softwares</a>

@@ -135,6 +135,13 @@ select {
   gap: 20px;
 }
 
+.brand-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
 .brand-mark {
   display: inline-flex;
   align-items: center;
@@ -144,21 +151,57 @@ select {
   letter-spacing: -0.015em;
   color: var(--text-primary);
   white-space: nowrap;
+  min-width: 0;
 }
 
 .brand-mark img {
   width: 28px;
   height: 28px;
   border-radius: 7px;
+  flex-shrink: 0;
 }
 
-.brand-sub {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--text-muted);
-  font-weight: 500;
-  padding-left: 8px;
+.brand-mark span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-institutions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 10px;
   border-left: 1px solid var(--border-hairline);
+  flex-shrink: 0;
+}
+
+.brand-inst-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 3px 5px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  opacity: 0.86;
+  transition: opacity 0.18s ease, transform 0.18s var(--ease-out), border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.brand-inst-link:hover,
+.brand-inst-link:focus-visible {
+  opacity: 1;
+  background: #ffffff;
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.32);
+  transform: translateY(-1px);
+}
+
+.brand-inst-link img {
+  height: 22px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .main-nav {
@@ -1611,6 +1654,20 @@ a.contact-card:hover {
 
 /* ---------- Responsive Breakpoints ---------- */
 
+@media (max-width: 1080px) {
+  .header-inner {
+    gap: 12px;
+  }
+
+  .main-nav {
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 0.84rem;
+  }
+}
+
 @media (max-width: 1020px) {
   .software-grid,
   .teaching-grid,
@@ -1634,11 +1691,7 @@ a.contact-card:hover {
   }
 }
 
-@media (max-width: 860px) {
-  .brand-sub {
-    display: none;
-  }
-
+@media (max-width: 960px) {
   .mobile-menu-btn {
     display: inline-flex;
   }
@@ -1671,7 +1724,9 @@ a.contact-card:hover {
     font-size: 1rem;
     padding: 4px 0;
   }
+}
 
+@media (max-width: 860px) {
   .hero {
     min-height: auto;
     max-height: none;
@@ -1723,18 +1778,37 @@ a.contact-card:hover {
   }
 
   .header-inner {
-    gap: 10px;
+    gap: 8px;
+  }
+
+  .brand-group {
+    gap: 8px;
   }
 
   .brand-mark {
-    font-size: 0.88rem;
-    gap: 8px;
+    font-size: 0.86rem;
+    gap: 7px;
     min-width: 0;
   }
 
-  .brand-mark span {
-    overflow: hidden;
-    text-overflow: ellipsis;
+  .brand-mark img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand-institutions {
+    gap: 4px;
+    padding-left: 8px;
+  }
+
+  .brand-inst-link {
+    height: 24px;
+    padding: 2px 4px;
+    border-radius: 5px;
+  }
+
+  .brand-inst-link img {
+    height: 18px;
   }
 
   .section {
@@ -1762,5 +1836,66 @@ a.contact-card:hover {
 
   .book-spotlight {
     padding: 22px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header .container {
+    padding: 0 12px;
+  }
+
+  .header-inner {
+    gap: 6px;
+  }
+
+  .brand-group {
+    gap: 6px;
+  }
+
+  .brand-mark {
+    font-size: 0.8rem;
+    gap: 5px;
+  }
+
+  .brand-mark img {
+    width: 21px;
+    height: 21px;
+  }
+
+  .brand-institutions {
+    gap: 4px;
+    padding-left: 6px;
+  }
+
+  .brand-inst-link {
+    height: 22px;
+    padding: 2px 3px;
+  }
+
+  .brand-inst-link img {
+    height: 16px;
+  }
+
+  .header-controls {
+    gap: 5px;
+  }
+
+  .lang-switcher {
+    padding: 4px 5px;
+    gap: 0;
+  }
+
+  .lang-switcher svg {
+    display: none;
+  }
+
+  .lang-select {
+    font-size: 0.74rem;
+    padding-right: 0;
+  }
+
+  .mobile-menu-btn {
+    width: 34px;
+    height: 34px;
   }
 }
