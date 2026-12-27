@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Masterarbeit in Angewandter Mathematik an der Universidade Estadual de Campinas (UNICAMP) — IMECC, betreut von Prof. Dr. José Luiz Boldrini, gefördert durch CAPES. Durchsuchbares PDF/A (76 Seiten) direkt in diesem Repository verfügbar, offiziell archiviert im institutionellen Repositorium der Unicamp.",
   "about.t1.dissertationLink": "Masterarbeit (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Referenz ansehen",
-  "pubs.phd2003.summary": "Doktorarbeit in Angewandter Mathematik (IMECC / UNICAMP). Der Volltext unterliegt der Verfügbarkeit im Repositorium/LibDigi der Unicamp (gedrucktes Exemplar erhalten, keine lokale Digitalisierung)."
+  "pubs.phd2003.summary": "Doktorarbeit in Angewandter Mathematik (IMECC / UNICAMP). Der Volltext unterliegt der Verfügbarkeit im Repositorium/LibDigi der Unicamp (gedrucktes Exemplar erhalten, keine lokale Digitalisierung).",
+  "pubs.filter.communication": "Kurzbeiträge",
+  "pubs.status.communication": "Erweiterte Zusammenfassung / Mitteilung",
+  "pubs.date.pendingConfirmation": "Jahr/Veranstaltung ausstehend",
+  "pubs.keywordsLabel": "Schlüsselwörter",
+  "pubs.bobko.venue": "Forschungsnotiz · Biomathematik-Archiv (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Fachbereich Mathematik, Bundesuniversität Paraná (UFPR) — unter Beteiligung des Programms für Tutorielle Bildung (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Untersuchung der Sterile-Insekten-Freisetzungsmethode (SIRM) mittels einer Reaktions-Diffusions-Gleichung für die Dichte normaler Insekten N(x,t) unter Einführung steriler Individuen n, Entdimensionalisierungen, Analyse kritischer Punkte zugehöriger gewöhnlicher Differentialgleichungen und Bedingungen für Wanderwellen (Referenz: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Populationsdynamik",
+  "pubs.bobko.kw2": "Wanderwellen",
+  "pubs.bobko.kw3": "Schädlingsbekämpfung",
+  "pubs.bobko.note": "Hinweis: Publikationsjahr und Veranstaltung stehen noch unter dokumentarischem Vorbehalt."
 }

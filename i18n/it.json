@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Tesi di Master in Matematica Applicata presso l'Universidade Estadual de Campinas (UNICAMP) — IMECC, relatore Prof. Dr. José Luiz Boldrini, con finanziamento CAPES. PDF/A ricercabile (76 pagine) disponibile direttamente in questo repository, con copia ufficiale archiviata nel Repository Istituzionale di Unicamp.",
   "about.t1.dissertationLink": "Tesi di Master (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Vedi Riferimento",
-  "pubs.phd2003.summary": "Tesi di Dottorato in Matematica Applicata (IMECC / UNICAMP). Il testo completo è soggetto alla disponibilità del repository/LibDigi di Unicamp (copia fisica conservata, senza digitalizzazione locale)."
+  "pubs.phd2003.summary": "Tesi di Dottorato in Matematica Applicata (IMECC / UNICAMP). Il testo completo è soggetto alla disponibilità del repository/LibDigi di Unicamp (copia fisica conservata, senza digitalizzazione locale).",
+  "pubs.filter.communication": "Comunicazioni",
+  "pubs.status.communication": "Riassunto esteso / Comunicazione",
+  "pubs.date.pendingConfirmation": "Anno/evento da confermare",
+  "pubs.keywordsLabel": "Parole chiave",
+  "pubs.bobko.venue": "Nota di ricerca · Archivio di Biomatematica (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Dipartimento di Matematica, Università Federale del Paraná (UFPR) — con partecipazione al Programma di Educazione Tutoriale (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Studio del Metodo di Rilascio di Insetti Sterili (SIRM) tramite un'equazione di reazione-diffusione per la densità di insetti normali N(x,t) con introduzione di individui sterili n, adimensionalizzazioni, analisi dei punti critici delle EDO associate e condizioni per onde viaggianti (riferimento: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Dinamica delle Popolazioni",
+  "pubs.bobko.kw2": "Onde Viaggianti",
+  "pubs.bobko.kw3": "Controllo dei Parassiti",
+  "pubs.bobko.note": "Nota: anno ed evento di pubblicazione sono ancora in attesa di conferma documentale."
 }

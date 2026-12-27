@@ -909,6 +909,11 @@ select {
   background: var(--accent-violet-dim);
 }
 
+.pub-badge-communication {
+  color: #5eead4;
+  background: rgba(45, 212, 191, 0.12);
+}
+
 .pub-venue {
   color: var(--text-primary);
   font-weight: 500;
@@ -933,10 +938,46 @@ select {
   color: #cbd5e1;
 }
 
+.pub-affiliation {
+  margin: -4px 0 12px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
 .pub-summary {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   font-size: 0.9rem;
   color: var(--text-secondary);
+  max-width: 78ch;
+}
+
+.pub-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.pub-keyword {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: #cbd5e1;
+  background: rgba(7, 11, 18, 0.72);
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+  padding: 2px 8px;
+}
+
+.pub-note {
+  margin: 0 0 16px;
+  padding-left: 10px;
+  border-left: 2px solid var(--border-strong);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-muted);
   max-width: 78ch;
 }
 

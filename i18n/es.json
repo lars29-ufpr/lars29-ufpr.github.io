@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Disertación de Maestría en Matemática Aplicada por la Universidade Estadual de Campinas (UNICAMP) — IMECC, dirigida por el Prof. Dr. José Luiz Boldrini, con financiamiento de CAPES. PDF/A consultable (76 páginas) disponible directamente en este repositorio, con registro oficial en el Repositorio Institucional de la Unicamp.",
   "about.t1.dissertationLink": "Disertación de Maestría (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Ver Referencia",
-  "pubs.phd2003.summary": "Tesis de Doctorado en Matemática Aplicada (IMECC / UNICAMP). El texto completo está sujeto a la disponibilidad del repositorio/LibDigi de la Unicamp (ejemplar físico preservado, sin digitalización local)."
+  "pubs.phd2003.summary": "Tesis de Doctorado en Matemática Aplicada (IMECC / UNICAMP). El texto completo está sujeto a la disponibilidad del repositorio/LibDigi de la Unicamp (ejemplar físico preservado, sin digitalización local).",
+  "pubs.filter.communication": "Comunicaciones",
+  "pubs.status.communication": "Resumen extendido / Comunicación",
+  "pubs.date.pendingConfirmation": "Año/evento por confirmar",
+  "pubs.keywordsLabel": "Palabras clave",
+  "pubs.bobko.venue": "Nota de investigación · Archivo de Biomatemática (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Departamento de Matemática, Universidad Federal de Paraná (UFPR) — con participación en el Programa de Educación Tutorial (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Estudio del Método de Liberación de Insectos Estériles (SIRM) mediante una ecuación de reacción-difusión para la densidad de insectos normales N(x,t) con introducción de estériles n, adimensionalizaciones, análisis de puntos críticos de EDO asociadas y condiciones de ondas viajeras (referencia: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Dinámica de Poblaciones",
+  "pubs.bobko.kw2": "Ondas Viajeras",
+  "pubs.bobko.kw3": "Control de Plagas",
+  "pubs.bobko.note": "Nota: el año y el evento de publicación aún esperan confirmación documental."
 }

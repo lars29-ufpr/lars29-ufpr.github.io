@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Dissertação de Mestrado em Matemática Aplicada pela Universidade Estadual de Campinas (UNICAMP) — IMECC, orientada pelo Prof. Dr. José Luiz Boldrini, com fomento da CAPES. PDF/A pesquisável (76 páginas) hospedado neste repositório, com cópia oficial arquivada no Repositório da Produção Científica e Intelectual da Unicamp.",
   "about.t1.dissertationLink": "Dissertação de Mestrado (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Ver Referência",
-  "pubs.phd2003.summary": "Tese de Doutorado em Matemática Aplicada (IMECC / UNICAMP). O texto completo está sujeito à disponibilidade do repositório/LibDigi da Unicamp (exemplar físico preservado, sem digitalização local)."
+  "pubs.phd2003.summary": "Tese de Doutorado em Matemática Aplicada (IMECC / UNICAMP). O texto completo está sujeito à disponibilidade do repositório/LibDigi da Unicamp (exemplar físico preservado, sem digitalização local).",
+  "pubs.filter.communication": "Comunicações",
+  "pubs.status.communication": "Resumo expandido / Comunicação",
+  "pubs.date.pendingConfirmation": "Ano/evento a confirmar",
+  "pubs.keywordsLabel": "Palavras-chave",
+  "pubs.bobko.venue": "Nota de pesquisa · Acervo Biomatemática (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Departamento de Matemática, Universidade Federal do Paraná (UFPR) — participação no Programa de Educação Tutorial (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Estudo do Método de Liberação de Insetos Estéreis (SIRM) via equação de reação-difusão para densidade de insetos normais N(x,t) com introdução de estéreis n, adimensionalizações, análise de pontos críticos de EDOs associadas e condições de ondas viajantes (referência: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Dinâmica de Populações",
+  "pubs.bobko.kw2": "Ondas Viajantes",
+  "pubs.bobko.kw3": "Controle de Pragas",
+  "pubs.bobko.note": "Nota: ano e evento de publicação ainda aguardam confirmação documental."
 }

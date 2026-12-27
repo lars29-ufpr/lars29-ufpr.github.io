@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Tesi de Màster en Matemàtica Aplicada a la Universidade Estadual de Campinas (UNICAMP) — IMECC, dirigida pel Prof. Dr. José Luiz Boldrini, amb finançament de CAPES. PDF/A cercable (76 pàgines) disponible directament en aquest repositori, amb registre oficial al Repositori Institucional de la Unicamp.",
   "about.t1.dissertationLink": "Tesi de Màster (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Veure Referència",
-  "pubs.phd2003.summary": "Tesi Doctoral en Matemàtica Aplicada (IMECC / UNICAMP). El text complet està subjecte a la disponibilitat del repositori/LibDigi de la Unicamp (exemplar físic preservat, sense digitalització local)."
+  "pubs.phd2003.summary": "Tesi Doctoral en Matemàtica Aplicada (IMECC / UNICAMP). El text complet està subjecte a la disponibilitat del repositori/LibDigi de la Unicamp (exemplar físic preservat, sense digitalització local).",
+  "pubs.filter.communication": "Comunicacions",
+  "pubs.status.communication": "Resum estès / Comunicació",
+  "pubs.date.pendingConfirmation": "Any/esdeveniment pendent",
+  "pubs.keywordsLabel": "Paraules clau",
+  "pubs.bobko.venue": "Nota de recerca · Arxiu de Biomatemàtica (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Departament de Matemàtica, Universitat Federal de Paraná (UFPR) — amb participació al Programa d'Educació Tutorial (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Estudi del Mètode d'Alliberament d'Insectes Estèrils (SIRM) mitjançant una equació de reacció-difusió per a la densitat d'insectes normals N(x,t) amb introducció d'individus estèrils n, adimensionalitzacions, anàlisi de punts crítics d'EDO associades i condicions d'ones viatgeres (referència: J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Dinàmica de Poblacions",
+  "pubs.bobko.kw2": "Ones Viatgeres",
+  "pubs.bobko.kw3": "Control de Plagues",
+  "pubs.bobko.note": "Nota: l'any i l'esdeveniment de publicació encara estan pendents de confirmació documental."
 }

@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "カンピーナス州立大学（UNICAMP）IMECC 応用数学専攻 修士論文（指導教員：Prof. Dr. José Luiz Boldrini、CAPES 助成）。検索可能な PDF/A 全文（76頁）を本リポジトリから直接閲覧でき、公式記録は Unicamp 機関リポジトリに収録されています。",
   "about.t1.dissertationLink": "修士論文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）",
   "pubs.openReference": "参照ページを見る",
-  "pubs.phd2003.summary": "応用数学博士論文（IMECC / UNICAMP）。全文の閲覧は Unicamp リポジトリ / LibDigi の稼働状況に依存します（冊子体は保存済み、ローカルでの電子化なし）。"
+  "pubs.phd2003.summary": "応用数学博士論文（IMECC / UNICAMP）。全文の閲覧は Unicamp リポジトリ / LibDigi の稼働状況に依存します（冊子体は保存済み、ローカルでの電子化なし）。",
+  "pubs.filter.communication": "研究ノート・発表",
+  "pubs.status.communication": "拡張アブストラクト・研究ノート",
+  "pubs.date.pendingConfirmation": "年・会議確認中",
+  "pubs.keywordsLabel": "キーワード",
+  "pubs.bobko.venue": "研究ノート · 数理生物学アーカイブ (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "パラナ連邦大学（UFPR）数学科 — チュートリアル教育プログラム（PET – Matemática – UFPR）参加。",
+  "pubs.bobko.summary": "不妊虫 n の導入を伴う通常昆虫密度 N(x,t) の反応拡散方程式を用いた不妊虫放飼法（SIRM）の研究。無次元化、付随する常微分方程式の臨界点解析、および進行波の成立条件を検討（参考文献：J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002）。",
+  "pubs.bobko.kw1": "個体群動態",
+  "pubs.bobko.kw2": "進行波",
+  "pubs.bobko.kw3": "害虫防除",
+  "pubs.bobko.note": "注記：発表年および学会・イベント名については資料による確認を継続中です。"
 }

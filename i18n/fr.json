@@ -148,5 +148,16 @@
   "pubs.stefan1999.summary": "Mémoire de Master en Mathématiques Appliquées à l'Universidade Estadual de Campinas (UNICAMP) — IMECC, dirigé par le Prof. Dr. José Luiz Boldrini, avec un financement CAPES. PDF/A consultable (76 pages) disponible directement dans ce dépôt, avec copie officielle archivée dans le dépôt institutionnel de l'Unicamp.",
   "about.t1.dissertationLink": "Mémoire de Master (1999) : Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Voir la Référence",
-  "pubs.phd2003.summary": "Thèse de Doctorat en Mathématiques Appliquées (IMECC / UNICAMP). L'accès au texte intégral dépend de la disponibilité du dépôt/LibDigi de l'Unicamp (exemplaire physique conservé, sans numérisation locale)."
+  "pubs.phd2003.summary": "Thèse de Doctorat en Mathématiques Appliquées (IMECC / UNICAMP). L'accès au texte intégral dépend de la disponibilité du dépôt/LibDigi de l'Unicamp (exemplaire physique conservé, sans numérisation locale).",
+  "pubs.filter.communication": "Communications",
+  "pubs.status.communication": "Résumé étendu / Communication",
+  "pubs.date.pendingConfirmation": "Année/événement à confirmer",
+  "pubs.keywordsLabel": "Mots-clés",
+  "pubs.bobko.venue": "Note de recherche · Archives de Biomathématiques (IMECC/UNICAMP)",
+  "pubs.bobko.affiliation": "Département de Mathématiques, Université Fédérale du Paraná (UFPR) — avec participation au Programme d'Éducation Tutorale (PET – Matemática – UFPR).",
+  "pubs.bobko.summary": "Étude de la méthode de lâcher d'insectes stériles (SIRM) via une équation de réaction-diffusion pour la densité d'insectes normaux N(x,t) avec introduction d'individus stériles n, adimensionnements, analyse des points critiques des EDO associées et conditions d'ondes progressives (référence : J.D. Murray, Mathematical Biology I: An Introduction, Springer-Verlag, 2002).",
+  "pubs.bobko.kw1": "Dynamique des Populations",
+  "pubs.bobko.kw2": "Ondes Progressives",
+  "pubs.bobko.kw3": "Lutte contre les Ravageurs",
+  "pubs.bobko.note": "Note : l'année et le colloque de publication restent en attente de confirmation documentaire."
 }

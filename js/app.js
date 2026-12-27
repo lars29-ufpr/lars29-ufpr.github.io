@@ -152,6 +152,7 @@ function renderPubFilters() {
   const counts = {
     all: state.publications.length,
     article: state.publications.filter((p) => p.type === 'article').length,
+    communication: state.publications.filter((p) => p.type === 'communication').length,
     submission: state.publications.filter((p) => p.type === 'submission').length,
     book: state.publications.filter((p) => p.type === 'book').length,
     thesis: state.publications.filter((p) => p.type === 'thesis').length
@@ -160,6 +161,7 @@ function renderPubFilters() {
   const defs = [
     { key: 'all', labelKey: 'pubs.filter.all' },
     { key: 'article', labelKey: 'pubs.filter.article' },
+    { key: 'communication', labelKey: 'pubs.filter.communication' },
     { key: 'submission', labelKey: 'pubs.filter.submission' },
     { key: 'book', labelKey: 'pubs.filter.book' },
     { key: 'thesis', labelKey: 'pubs.filter.thesis' }
@@ -200,11 +202,13 @@ function renderPublications() {
       const badgeClass =
         pub.type === 'article'
           ? 'pub-badge-published'
-          : pub.type === 'book'
-            ? 'pub-badge-book'
-            : pub.type === 'thesis'
-              ? 'pub-badge-thesis'
-              : 'pub-badge-submitted';
+          : pub.type === 'communication'
+            ? 'pub-badge-communication'
+            : pub.type === 'book'
+              ? 'pub-badge-book'
+              : pub.type === 'thesis'
+                ? 'pub-badge-thesis'
+                : 'pub-badge-submitted';
 
       const statusText = i18n.t(pub.statusKey);
       const dateText = pub.dateLabelKey
@@ -213,7 +217,17 @@ function renderPublications() {
       const titleText = pub.title && pub.title.trim() ? pub.title : i18n.t(pub.titleFallbackKey || 'pubs.cqd.placeholderTitle');
       const venueBase = pub.venueKey ? i18n.t(pub.venueKey) : (pub.venue || '');
       const venueLine = venueBase && pub.details ? `${venueBase} · ${pub.details}` : (venueBase || pub.details || '');
+      const affiliationText = pub.affiliationKey ? i18n.t(pub.affiliationKey) : '';
       const summaryText = pub.summaryKey ? i18n.t(pub.summaryKey) : '';
+      const keywords = Array.isArray(pub.keywordsKeys)
+        ? pub.keywordsKeys.map((k) => i18n.t(k)).filter(Boolean)
+        : [];
+      const keywordsHtml = keywords.length
+        ? `<ul class="pub-keywords" aria-label="${escapeHtml(i18n.t('pubs.keywordsLabel'))}">${keywords
+            .map((kw) => `<li class="pub-keyword">${escapeHtml(kw)}</li>`)
+            .join('')}</ul>`
+        : '';
+      const noteText = pub.noteKey ? i18n.t(pub.noteKey) : '';
 
       const doiHtml = pub.doi
         ? `<a class="pub-doi" href="${escapeHtml(pub.doiUrl || `https://doi.org/${pub.doi}`)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(pub.doi)}</a>`
@@ -228,7 +242,7 @@ function renderPublications() {
       const bibId = `bib-${pub.id}`;
 
       return `
-        <article class="pub-card${summaryText ? '' : ' pub-card-compact'}">
+        <article class="pub-card${summaryText || affiliationText || noteText ? '' : ' pub-card-compact'}">
           <div class="pub-meta">
             <span class="pub-badge ${badgeClass}">${escapeHtml(statusText)}</span>
             ${venueLine ? `<span class="pub-venue">${escapeHtml(venueLine)}</span>` : ''}
@@ -236,7 +250,10 @@ function renderPublications() {
           </div>
           <h3 class="pub-title">${escapeHtml(titleText)}</h3>
           <p class="pub-authors">${escapeHtml(pub.authors)}</p>
+          ${affiliationText ? `<p class="pub-affiliation">${escapeHtml(affiliationText)}</p>` : ''}
           ${summaryText ? `<p class="pub-summary">${escapeHtml(summaryText)}</p>` : ''}
+          ${keywordsHtml}
+          ${noteText ? `<p class="pub-note">${escapeHtml(noteText)}</p>` : ''}
           <div class="pub-footer">
             <div>${doiHtml}</div>
             <div class="pub-actions">
