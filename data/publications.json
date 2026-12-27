@@ -26,12 +26,11 @@
       "statusKey": "pubs.status.submitted",
       "venue": "C.Q.D. — Revista Eletrônica Paulista de Matemática",
       "details": "",
-      "title": "",
-      "titleFallbackKey": "pubs.cqd.placeholderTitle",
+      "title": "dplane: uma aplicação web/PWA open-source e multilíngue para o ensino de sistemas dinâmicos discretos",
       "authors": "Luiz Antonio Ribeiro de Santana",
       "doi": "",
       "url": "",
-      "bibtex": "@unpublished{RibeiroDeSantana2026CQD,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {Manuscrito submetido {\\`a} C.Q.D.},\n  note   = {Submetido {\\`a} C.Q.D. -- Revista Eletr{\\^o}nica Paulista de Matem{\\'a}tica},\n  month  = dec,\n  year   = {2026}\n}"
+      "bibtex": "@unpublished{RibeiroDeSantana2026CQD,\n  author = {Ribeiro de Santana, Luiz Antonio},\n  title  = {dplane: uma aplica{\\c{c}}{\\~a}o web/PWA open-source e multil{\\'\\i}ngue para o ensino de sistemas din{\\^a}micos discretos},\n  note   = {Submetido {\\`a} C.Q.D. -- Revista Eletr{\\^o}nica Paulista de Matem{\\'a}tica},\n  month  = dec,\n  year   = {2026}\n}"
     },
     {
       "id": "rmu-2026-lockwood-chebyshev",
