@@ -44,7 +44,7 @@
   "software.dplane.role": "Sistemes Dinàmics Discrets i Fractals",
   "software.dplane.desc": "Simulador web interactiu per a sistemes discrets 1D i 2D, diagrames Cobweb, cascades de bifurcació, mapes caòtics, conques d'atracció i fractals en el pla complex.",
   "software.retrat.role": "Sistemes Polinomials i Disc de Poincaré",
-  "software.retrat.desc": "Exploració interactiva de retrats de fase polinomials planars compactificats al disc de Poincaré, amb anàlisi a l'infinit i interfície en 12 idiomes.",
+  "software.retrat.desc": "Projecte finalitzat i arxivat el desembre de 2026 arran de P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), que cobreix de manera completa l'anàlisi qualitativa de sistemes polinomials al navegador.",
   "software.palantir.role": "Laboratori 3D / Multidimensional",
   "software.palantir.desc": "Laboratori de visualització 3D i multidimensional per a sistemes dinàmics no lineals, atractors estranys, bifurcacions i caos determinista.",
   "pubs.eyebrow": "Producció Científica",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Divulgació Matemàtica",
   "pubs.pombos.note": "Registre històric preservat a partir d'una còpia de treball/enviament (sense edició matemàtica retroactiva); l'arxiu original conté imprecisions de redacció i notació (especialment a l'Aplicació 6) i el lloc web oficial de la RPM presenta inestabilitat.",
   "pubs.openProceedingsPdf": "Actes (PDF)",
-  "pubs.openAbstractPdf": "Resum (PDF)"
+  "pubs.openAbstractPdf": "Resum (PDF)",
+  "software.archivedTitle": "Projectes arxivats / finalitzats",
+  "software.archivedBadge": "Finalitzat · Arxivat",
+  "software.retrat.archivedDate": "Desembre de 2026",
+  "software.retrat.archivedCredits": "Autoria: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Agraïments a Alex Carlucci Rezende (DM-UFSCar) i als autors de P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Obre P4 v9.2.2"
 }

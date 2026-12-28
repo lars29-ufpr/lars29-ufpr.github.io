@@ -44,7 +44,7 @@
   "software.dplane.role": "Sistemas Dinâmicos Discretos & Fractais",
   "software.dplane.desc": "Simulador web interativo para sistemas discretos 1D e 2D, diagramas de teia (Cobweb), cascatas de bifurcação, mapas caóticos, bacias de atração e fractais no plano complexo.",
   "software.retrat.role": "Sistemas Polinomiais & Disco de Poincaré",
-  "software.retrat.desc": "Exploração interativa de retratos de fase polinomiais planares compactificados no disco de Poincaré, com análise no infinito e interface em 12 idiomas.",
+  "software.retrat.desc": "Projeto encerrado e arquivado em dezembro de 2026 em decorrência do P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), que atende de forma completa à análise qualitativa de sistemas polinomiais no navegador.",
   "software.palantir.role": "Laboratório 3D / Multidimensional",
   "software.palantir.desc": "Laboratório de visualização 3D e multidimensional para sistemas dinâmicos não lineares, atratores estranhos, bifurcações e caos determinístico.",
   "pubs.eyebrow": "Produção Científica",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Divulgação Matemática",
   "pubs.pombos.note": "Registro histórico preservado a partir de cópia de trabalho/submissão (sem edição matemática retroativa); o arquivo original contém imprecisões de redação e notação (notadamente na Aplicação 6) e o site oficial da RPM apresenta instabilidade.",
   "pubs.openProceedingsPdf": "Anais (PDF)",
-  "pubs.openAbstractPdf": "Resumo (PDF)"
+  "pubs.openAbstractPdf": "Resumo (PDF)",
+  "software.archivedTitle": "Projetos arquivados / encerrados",
+  "software.archivedBadge": "Encerrado · Arquivado",
+  "software.retrat.archivedDate": "Dezembro de 2026",
+  "software.retrat.archivedCredits": "Autoria: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Agradecimentos a Alex Carlucci Rezende (DM-UFSCar) e aos autores do P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Abrir P4 v9.2.2"
 }

@@ -44,7 +44,7 @@
   "software.dplane.role": "离散动力系统与分形",
   "software.dplane.desc": "面向一维/二维离散系统、蛛网图（Cobweb）、分岔级联、混沌映射、吸引盆与复平面分形的交互式网页模拟器。",
   "software.retrat.role": "多项式系统与庞加莱圆盘",
-  "software.retrat.desc": "在庞加莱圆盘上交互探索平面多项式动力系统相图与无穷远平衡点，原生支持 12 种语言。",
+  "software.retrat.desc": "该项目已于2026年12月终止并归档，因 P4 v9.2.2（Rust/WebAssembly，LGPL-3.0-or-later）已在浏览器中提供完整的平面多项式系统定性分析功能。",
   "software.palantir.role": "三维 / 多维实验室",
   "software.palantir.desc": "面向非线性动力系统、奇异吸引子、分岔与确定性混沌的三维及多维可视化实验室。",
   "pubs.eyebrow": "科研成果",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "数学科普",
   "pubs.pombos.note": "本文件作为历史档案保留自工作稿/投稿副本（未进行事后数学修订）；原始文档存在文字与记号上的不精确之处（尤其是应用 6），且 RPM 官方网站存在访问不稳定的情况。",
   "pubs.openProceedingsPdf": "论文集 (PDF)",
-  "pubs.openAbstractPdf": "摘要 (PDF)"
+  "pubs.openAbstractPdf": "摘要 (PDF)",
+  "software.archivedTitle": "已归档 / 已终止项目",
+  "software.archivedBadge": "已终止 · 已归档",
+  "software.retrat.archivedDate": "2026年12月",
+  "software.retrat.archivedCredits": "作者：Luiz Antonio Ribeiro de Santana (DMAT — UFPR)。致谢：Alex Carlucci Rezende (DM-UFSCar) 及 P4 作者团队 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa)。",
+  "software.retrat.openP4": "打开 P4 v9.2.2"
 }

@@ -44,7 +44,7 @@
   "software.dplane.role": "Sistemas Dinámicos Discretos y Fractales",
   "software.dplane.desc": "Simulador web interactivo para sistemas discretos 1D y 2D, diagramas Cobweb, cascadas de bifurcación, mapas caóticos, cuencas de atracción y fractales en el plano complejo.",
   "software.retrat.role": "Sistemas Polinomiales y Disco de Poincaré",
-  "software.retrat.desc": "Exploración interactiva de retratos de fase polinomiales planos compactificados en el disco de Poincaré, con análisis en el infinito e interfaz en 12 idiomas.",
+  "software.retrat.desc": "Proyecto finalizado y archivado en diciembre de 2026 como consecuencia de P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), que ofrece análisis cualitativo completo de sistemas polinomiales en el navegador.",
   "software.palantir.role": "Laboratorio 3D / Multidimensional",
   "software.palantir.desc": "Laboratorio de visualización 3D y multidimensional para sistemas dinámicos no lineales, atractores extraños, bifurcaciones y caos determinista.",
   "pubs.eyebrow": "Producción Científica",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Divulgación Matemática",
   "pubs.pombos.note": "Registro histórico preservado a partir de una copia de trabajo/envío (sin edición matemática retroactiva); el archivo original contiene imprecisiones de redacción y notación (especialmente en la Aplicación 6) y el sitio oficial de la RPM presenta inestabilidad.",
   "pubs.openProceedingsPdf": "Actas (PDF)",
-  "pubs.openAbstractPdf": "Resumen (PDF)"
+  "pubs.openAbstractPdf": "Resumen (PDF)",
+  "software.archivedTitle": "Proyectos archivados / finalizados",
+  "software.archivedBadge": "Finalizado · Archivado",
+  "software.retrat.archivedDate": "Diciembre de 2026",
+  "software.retrat.archivedCredits": "Autoría: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Agradecimientos a Alex Carlucci Rezende (DM-UFSCar) y a los autores de P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Abrir P4 v9.2.2"
 }

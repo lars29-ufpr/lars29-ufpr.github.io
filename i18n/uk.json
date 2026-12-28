@@ -44,7 +44,7 @@
   "software.dplane.role": "Дискретні системи та фрактали",
   "software.dplane.desc": "Інтерактивний веб-симулятор 1D і 2D дискретних систем, діаграм Cobweb, каскадів біфуркацій, хаотичних відображень і комплексних фракталів.",
   "software.retrat.role": "Поліноміальні системи та круг Пуанкаре",
-  "software.retrat.desc": "Інтерактивне дослідження плоских поліноміальних фазових портретів на крузі Пуанкаре з аналізом на нескінченності та підтримкою 12 мов.",
+  "software.retrat.desc": "Проєкт завершено та архівовано у грудні 2026 року у зв'язку з виходом P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), що забезпечує повний якісний аналіз поліноміальних систем у браузері.",
   "software.palantir.role": "3D / багатовимірна лабораторія",
   "software.palantir.desc": "Лабораторія 3D та багатовимірної візуалізації нелінійних динамічних систем, дивних атракторів, біфуркацій і детермінованого хаосу.",
   "pubs.eyebrow": "Науковий доробок",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Популяризація математики",
   "pubs.pombos.note": "Історичний запис збережено з робочої/поданої копії (без ретроактивного математичного редагування); оригінальний файл містить неточності у формулюваннях і позначеннях (зокрема у Застосуванні 6), а офіційний сайт RPM працює нестабільно.",
   "pubs.openProceedingsPdf": "Праці (PDF)",
-  "pubs.openAbstractPdf": "Тези (PDF)"
+  "pubs.openAbstractPdf": "Тези (PDF)",
+  "software.archivedTitle": "Архівні / завершені проєкти",
+  "software.archivedBadge": "Завершено · В архіві",
+  "software.retrat.archivedDate": "Грудень 2026",
+  "software.retrat.archivedCredits": "Автор: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Подяка Alex Carlucci Rezende (DM-UFSCar) та авторам P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Відкрити P4 v9.2.2"
 }

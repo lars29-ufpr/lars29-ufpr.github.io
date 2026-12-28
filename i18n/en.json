@@ -44,7 +44,7 @@
   "software.dplane.role": "Discrete Dynamical Systems & Fractals",
   "software.dplane.desc": "Interactive web simulator for 1D and 2D discrete systems, cobweb diagrams, bifurcation cascades, chaotic maps, basins of attraction, and complex-plane fractals.",
   "software.retrat.role": "Polynomial Systems & Poincaré Disc",
-  "software.retrat.desc": "Interactive exploration of planar polynomial phase portraits compactified on the Poincaré disc, with equilibria at infinity and a 12-language interface.",
+  "software.retrat.desc": "Project discontinued and archived in December 2026 following P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), which provides complete qualitative analysis of planar polynomial systems directly in the browser.",
   "software.palantir.role": "3D / Multidimensional Lab",
   "software.palantir.desc": "3D and multidimensional visualization laboratory for nonlinear dynamical systems, strange attractors, bifurcations, and deterministic chaos.",
   "pubs.eyebrow": "Scholarly Output",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Mathematical Outreach",
   "pubs.pombos.note": "Historical record preserved from a working/submission copy (without retroactive mathematical editing); the original file contains wording and notation inaccuracies (notably in Application 6), and the official RPM website experiences instability.",
   "pubs.openProceedingsPdf": "Proceedings (PDF)",
-  "pubs.openAbstractPdf": "Abstract (PDF)"
+  "pubs.openAbstractPdf": "Abstract (PDF)",
+  "software.archivedTitle": "Archived / Discontinued Projects",
+  "software.archivedBadge": "Discontinued · Archived",
+  "software.retrat.archivedDate": "December 2026",
+  "software.retrat.archivedCredits": "Author: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Acknowledgments to Alex Carlucci Rezende (DM-UFSCar) and the authors of P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Open P4 v9.2.2"
 }

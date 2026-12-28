@@ -44,7 +44,7 @@
   "software.dplane.role": "Sistemi Dinamici Discreti e Frattali",
   "software.dplane.desc": "Simulatore web interattivo per sistemi discreti 1D e 2D, diagrammi a ragnatela (Cobweb), cascate di biforcazione, mappe caotiche e frattali complessi.",
   "software.retrat.role": "Sistemi Polinomiali e Disco di Poincaré",
-  "software.retrat.desc": "Esplorazione interattiva di ritratti di fase polinomiali planari compattificati sul disco di Poincaré, con analisi all'infinito e interfaccia in 12 lingue.",
+  "software.retrat.desc": "Progetto concluso e archiviato nel dicembre 2026 in seguito a P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later), che offre un'analisi qualitativa completa dei sistemi polinomiali nel browser.",
   "software.palantir.role": "Laboratorio 3D / Multidimensionale",
   "software.palantir.desc": "Laboratorio di visualizzazione 3D e multidimensionale per sistemi dinamici non lineari, attrattori strani, biforcazioni e caos deterministico.",
   "pubs.eyebrow": "Produzione Scientifica",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Divulgazione Matematica",
   "pubs.pombos.note": "Documento storico preservato da una copia di lavoro/sottomissione (senza modifiche matematiche retroattive); il file originale contiene imprecisioni redazionali e di notazione (in particolare nell'Applicazione 6) e il sito ufficiale della RPM presenta instabilità.",
   "pubs.openProceedingsPdf": "Atti (PDF)",
-  "pubs.openAbstractPdf": "Riassunto (PDF)"
+  "pubs.openAbstractPdf": "Riassunto (PDF)",
+  "software.archivedTitle": "Progetti archiviati / conclusi",
+  "software.archivedBadge": "Concluso · Archiviato",
+  "software.retrat.archivedDate": "Dicembre 2026",
+  "software.retrat.archivedCredits": "Autore: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Ringraziamenti ad Alex Carlucci Rezende (DM-UFSCar) e agli autori di P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "Apri P4 v9.2.2"
 }

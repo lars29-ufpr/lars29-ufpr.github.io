@@ -44,7 +44,7 @@
   "software.dplane.role": "Diskrete Systeme & Fraktale",
   "software.dplane.desc": "Interaktiver Web-Simulator für diskrete 1D- und 2D-Systeme, Cobweb-Diagramme, Bifurkationskaskaden, chaotische Abbildungen und komplexe Fraktale.",
   "software.retrat.role": "Polynomsysteme & Poincaré-Scheibe",
-  "software.retrat.desc": "Interaktive Untersuchung planarer polynomialer Phasenporträts auf der Poincaré-Scheibe mit Analyse im Unendlichen und 12 Sprachen.",
+  "software.retrat.desc": "Projekt im Dezember 2026 infolge von P4 v9.2.2 (Rust/WebAssembly, LGPL-3.0-or-later) eingestellt und archiviert, das eine vollständige qualitative Analyse polynomialer Systeme direkt im Browser bietet.",
   "software.palantir.role": "3D- / Multidimensionales Labor",
   "software.palantir.desc": "3D- und multidimensionales Visualisierungslabor für nichtlineare dynamische Systeme, seltsame Attraktoren, Bifurkationen und deterministisches Chaos.",
   "pubs.eyebrow": "Wissenschaftliche Arbeiten",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "Mathematikvermittlung",
   "pubs.pombos.note": "Historisches Dokument, unverändert aus einer Arbeits-/Einreichungskopie bewahrt (ohne nachträgliche mathematische Bearbeitung); die Originaldatei enthält sprachliche und notatorische Ungenauigkeiten (insbesondere in Anwendung 6), und die offizielle RPM-Website ist instabil.",
   "pubs.openProceedingsPdf": "Tagungsband (PDF)",
-  "pubs.openAbstractPdf": "Abstract (PDF)"
+  "pubs.openAbstractPdf": "Abstract (PDF)",
+  "software.archivedTitle": "Archivierte / Eingestellte Projekte",
+  "software.archivedBadge": "Eingestellt · Archiviert",
+  "software.retrat.archivedDate": "Dezember 2026",
+  "software.retrat.archivedCredits": "Autor: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Dank an Alex Carlucci Rezende (DM-UFSCar) und die Autoren von P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
+  "software.retrat.openP4": "P4 v9.2.2 öffnen"
 }

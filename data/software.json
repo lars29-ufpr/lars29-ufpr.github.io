@@ -38,16 +38,6 @@
       "roleKey": "software.dplane.role"
     },
     {
-      "id": "retrat",
-      "name": "Retrat",
-      "icon": "assets/retrat-icon.png",
-      "iconType": "image",
-      "accent": "cyan",
-      "status": "development",
-      "portalUrl": "https://lars29-ufpr.github.io/suite-edo/#roadmap",
-      "roleKey": "software.retrat.role"
-    },
-    {
       "id": "palantir",
       "name": "Palantir Dynamica",
       "icon": "assets/palantir-icon.png",
@@ -56,6 +46,25 @@
       "status": "development",
       "portalUrl": "https://lars29-ufpr.github.io/suite-edo/#roadmap",
       "roleKey": "software.palantir.role"
+    }
+  ],
+  "archived": [
+    {
+      "id": "retrat",
+      "name": "Retrat",
+      "icon": "assets/retrat-icon.png",
+      "iconType": "image",
+      "status": "archived",
+      "archivedDate": "2026-12",
+      "roleKey": "software.retrat.role",
+      "dateKey": "software.retrat.archivedDate",
+      "descKey": "software.retrat.desc",
+      "creditsKey": "software.retrat.archivedCredits",
+      "successorName": "P4 v9.2.2",
+      "successorTech": "Rust/WebAssembly",
+      "successorLicense": "LGPL-3.0-or-later",
+      "successorUrl": "https://oscarsaleta.github.io/P4/",
+      "successorLabelKey": "software.retrat.openP4"
     }
   ]
 }

@@ -44,7 +44,7 @@
   "software.dplane.role": "離散力学系・フラクタル",
   "software.dplane.desc": "1次元・2次元離散力学系、クモの巣図法（Cobweb）、分岐カスケード、カオス写像、複素平面フラクタルと吸引域のインタラクティブ Web シミュレータ。",
   "software.retrat.role": "多項式力学系・ポアンカレ円板",
-  "software.retrat.desc": "ポアンカレ円板上にコンパクト化された平面多項式力学系の相図と無限遠平衡点を 12 言語で探索する Web アプリ。",
+  "software.retrat.desc": "2026年12月に終了・アーカイブされました。ブラウザ上で平面多項式系の定性的解析を包括的に提供する P4 v9.2.2（Rust/WebAssembly、LGPL-3.0-or-later）の公開に伴う措置です。",
   "software.palantir.role": "3次元・多次元ラボ",
   "software.palantir.desc": "非線形力学系、ストレンジアトラクター、分岐、決定論的カオスのための 3D・多次元可視化ラボ。",
   "pubs.eyebrow": "研究業績",
@@ -172,5 +172,10 @@
   "pubs.pombos.kw3": "数学普及・解説",
   "pubs.pombos.note": "作業版・投稿時コピーからそのまま保存した歴史的記録です（遡及的な数学的修正なし）。原ファイルには文章および記法上の不正確さ（特に応用6）が含まれており、RPM公式サイトにも不安定性が見られます。",
   "pubs.openProceedingsPdf": "予稿集 (PDF)",
-  "pubs.openAbstractPdf": "要旨 (PDF)"
+  "pubs.openAbstractPdf": "要旨 (PDF)",
+  "software.archivedTitle": "アーカイブ・終了済みプロジェクト",
+  "software.archivedBadge": "終了・アーカイブ済み",
+  "software.retrat.archivedDate": "2026年12月",
+  "software.retrat.archivedCredits": "作者: Luiz Antonio Ribeiro de Santana (DMAT — UFPR)。謝辞: Alex Carlucci Rezende (DM-UFSCar) および P4 の開発者 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa)。",
+  "software.retrat.openP4": "P4 v9.2.2 を開く"
 }

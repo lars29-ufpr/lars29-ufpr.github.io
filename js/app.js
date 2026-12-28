@@ -102,7 +102,7 @@ function renderSoftware() {
   const grid = document.getElementById('software-grid');
   if (!grid || !state.software) return;
 
-  const projects = state.software.projects || [];
+  const projects = (state.software.projects || []).filter((sw) => sw.status !== 'archived');
   grid.innerHTML = projects
     .map((sw) => {
       const isLive = sw.status === 'live';
@@ -143,6 +143,65 @@ function renderSoftware() {
       `;
     })
     .join('');
+
+  const archivedWrap = document.getElementById('software-archived');
+  if (!archivedWrap) return;
+
+  const archived = state.software.archived || [];
+  if (!archived.length) {
+    archivedWrap.hidden = true;
+    archivedWrap.innerHTML = '';
+    return;
+  }
+
+  archivedWrap.hidden = false;
+  archivedWrap.innerHTML = `
+    <div style="margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--border-hairline);">
+      <p class="section-eyebrow" style="color: var(--text-muted); margin-bottom: 12px;">${escapeHtml(i18n.t('software.archivedTitle'))}</p>
+      <div class="pub-list">
+        ${archived
+          .map((sw) => {
+            const roleText = sw.roleKey ? i18n.t(sw.roleKey) : '';
+            const dateText = sw.dateKey ? i18n.t(sw.dateKey) : (sw.archivedDate || '');
+            const metaLine = [roleText, dateText].filter(Boolean).join(' · ');
+            const descText = sw.descKey ? i18n.t(sw.descKey) : '';
+            const creditsText = sw.creditsKey ? i18n.t(sw.creditsKey) : '';
+            const hasSuccessor = isConfiguredUrl(sw.successorUrl);
+            const openLabel = sw.successorLabelKey ? i18n.t(sw.successorLabelKey) : (sw.successorName || '');
+
+            return `
+              <article class="pub-card pub-card-compact" style="opacity: 0.92;">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge-archive">${escapeHtml(i18n.t('software.archivedBadge'))}</span>
+                  <span class="pub-venue">${escapeHtml(sw.name)}</span>
+                  ${metaLine ? `<span class="pub-date">${escapeHtml(metaLine)}</span>` : ''}
+                </div>
+                ${descText ? `<p class="pub-summary" style="margin-bottom: 10px;">${escapeHtml(descText)}</p>` : ''}
+                ${creditsText ? `<p class="pub-note" style="margin-bottom: 14px;">${escapeHtml(creditsText)}</p>` : ''}
+                ${
+                  hasSuccessor
+                    ? `
+                      <div class="pub-footer" style="padding-top: 12px;">
+                        <div>
+                          <a class="pub-doi" href="${escapeHtml(sw.successorUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sw.successorUrl)}</a>
+                        </div>
+                        <div class="pub-actions">
+                          <a href="${escapeHtml(sw.successorUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            <span>${escapeHtml(openLabel)}</span>
+                            ${getSvgIcon('external')}
+                          </a>
+                        </div>
+                      </div>
+                    `
+                    : ''
+                }
+              </article>
+            `;
+          })
+          .join('')}
+      </div>
+    </div>
+  `;
 }
 
 function renderPubFilters() {

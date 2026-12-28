@@ -14,7 +14,7 @@ lars29-ufpr.github.io/
 │   └── phase-hero.js       # Retrato de fase 2D (RK4) interativo no Canvas
 ├── data/
 │   ├── links.json          # E-mail, perfis acadêmicos (Lattes, ORCID, Scholar) e analytics
-│   ├── software.json       # Vitrine da Suíte EDO (dfieldX, pplaneX, dplane, Retrat, Palantir)
+│   ├── software.json       # Vitrine da Suíte EDO (dfieldX, pplaneX, dplane, Palantir) e arquivados (Retrat)
 │   └── publications.json   # Artigos, submissões, livro e registros BibTeX
 ├── i18n/                   # 12 idiomas completos (pt-br, en, es, fr, de, it, ca, ru, bg, uk, ja, zh-cn)
 └── assets/                 # Retrato otimizado (avatar.webp/jpg), ícones, favicon.svg e og-card.png
