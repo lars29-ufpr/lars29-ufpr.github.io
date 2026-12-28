@@ -177,5 +177,6 @@
   "software.archivedBadge": "Discontinued · Archived",
   "software.retrat.archivedDate": "December 2026",
   "software.retrat.archivedCredits": "Author: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Acknowledgments to Alex Carlucci Rezende (DM-UFSCar) and the authors of P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
-  "software.retrat.openP4": "Open P4 v9.2.2"
+  "software.retrat.openP4": "Open P4 v9.2.2",
+  "software.retrat.openArchived": "Open Retrat (archived)"
 }

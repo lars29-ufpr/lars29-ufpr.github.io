@@ -177,5 +177,6 @@
   "software.archivedBadge": "已终止 · 已归档",
   "software.retrat.archivedDate": "2026年12月",
   "software.retrat.archivedCredits": "作者：Luiz Antonio Ribeiro de Santana (DMAT — UFPR)。致谢：Alex Carlucci Rezende (DM-UFSCar) 及 P4 作者团队 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa)。",
-  "software.retrat.openP4": "打开 P4 v9.2.2"
+  "software.retrat.openP4": "打开 P4 v9.2.2",
+  "software.retrat.openArchived": "打开 Retrat（已归档）"
 }

@@ -64,7 +64,9 @@
       "successorTech": "Rust/WebAssembly",
       "successorLicense": "LGPL-3.0-or-later",
       "successorUrl": "https://oscarsaleta.github.io/P4/",
-      "successorLabelKey": "software.retrat.openP4"
+      "successorLabelKey": "software.retrat.openP4",
+      "archiveUrl": "https://lars29-ufpr.github.io/retrat/",
+      "archiveLabelKey": "software.retrat.openArchived"
     }
   ]
 }

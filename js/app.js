@@ -168,6 +168,19 @@ function renderSoftware() {
             const creditsText = sw.creditsKey ? i18n.t(sw.creditsKey) : '';
             const hasSuccessor = isConfiguredUrl(sw.successorUrl);
             const openLabel = sw.successorLabelKey ? i18n.t(sw.successorLabelKey) : (sw.successorName || '');
+            const hasArchive = isConfiguredUrl(sw.archiveUrl);
+            const archiveLabel = sw.archiveLabelKey ? i18n.t(sw.archiveLabelKey) : sw.name;
+
+            const actionsHtml = [
+              hasSuccessor
+                ? `<a href="${escapeHtml(sw.successorUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><span>${escapeHtml(openLabel)}</span> ${getSvgIcon('external')}</a>`
+                : '',
+              hasArchive
+                ? `<a href="${escapeHtml(sw.archiveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span>${escapeHtml(archiveLabel)}</span> ${getSvgIcon('external')}</a>`
+                : ''
+            ]
+              .filter(Boolean)
+              .join('');
 
             return `
               <article class="pub-card pub-card-compact" style="opacity: 0.92;">
@@ -179,18 +192,10 @@ function renderSoftware() {
                 ${descText ? `<p class="pub-summary" style="margin-bottom: 10px;">${escapeHtml(descText)}</p>` : ''}
                 ${creditsText ? `<p class="pub-note" style="margin-bottom: 14px;">${escapeHtml(creditsText)}</p>` : ''}
                 ${
-                  hasSuccessor
+                  actionsHtml
                     ? `
                       <div class="pub-footer" style="padding-top: 12px;">
-                        <div>
-                          <a class="pub-doi" href="${escapeHtml(sw.successorUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sw.successorUrl)}</a>
-                        </div>
-                        <div class="pub-actions">
-                          <a href="${escapeHtml(sw.successorUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                            <span>${escapeHtml(openLabel)}</span>
-                            ${getSvgIcon('external')}
-                          </a>
-                        </div>
+                        <div class="pub-actions">${actionsHtml}</div>
                       </div>
                     `
                     : ''
