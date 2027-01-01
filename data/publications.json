@@ -213,10 +213,10 @@
       "doiUrl": "https://doi.org/10.47749/T/UNICAMP.1999.175843",
       "url": "docs/santana-1999-dissertacao-stefan.pdf",
       "openLabelKey": "pubs.openPdf",
-      "secondaryUrl": "https://doi.org/10.47749/T/UNICAMP.1999.175843",
-      "secondaryOpenLabelKey": "pubs.openUnicampRepo",
+      "secondaryUrl": "https://acervus.unicamp.br/VisualizadorPdf?codigoArquivo=504503&tipoMidia=0",
+      "secondaryOpenLabelKey": "pubs.downloadUnicamp",
       "summaryKey": "pubs.stefan1999.summary",
-      "bibtex": "@mastersthesis{santana1999stefan,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Problema de Stefan de uma fase: o caso unidimensional},\n  school  = {Universidade Estadual de Campinas (UNICAMP) -- IMECC},\n  year    = {1999},\n  address = {Campinas, SP},\n  type    = {Disserta{\\c{c}}{\\~a}o (Mestrado em Matem{\\'a}tica Aplicada)},\n  note    = {Orientador: Prof. Dr. Jos{\\'e} Luiz Boldrini. 76 p. Fomento: CAPES.},\n  doi     = {10.47749/T/UNICAMP.1999.175843},\n  url     = {https://lars29-ufpr.github.io/docs/santana-1999-dissertacao-stefan.pdf}\n}"
+      "bibtex": "@mastersthesis{santana1999stefan,\n  author  = {Luiz Antonio Ribeiro de Santana},\n  title   = {Problema de Stefan de uma fase: o caso unidimensional},\n  school  = {Universidade Estadual de Campinas (UNICAMP) -- IMECC},\n  year    = {1999},\n  month   = jun,\n  address = {Campinas, SP},\n  type    = {Disserta{\\c{c}}{\\~a}o (Mestrado em Matem{\\'a}tica Aplicada)},\n  note    = {Orientador: Prof. Dr. Jos{\\'e} Luiz Boldrini. Banca: Prof. Dr. Marko Antonio Rojas Medar e Prof. Dr. Jaime Angulo Pava. Defendida em 30 de junho de 1999. 76 p. (81 p. no PDF). Fomento: CAPES.},\n  doi     = {10.47749/T/UNICAMP.1999.175843},\n  url     = {https://lars29-ufpr.github.io/docs/santana-1999-dissertacao-stefan.pdf}\n}"
     }
   ]
 }
