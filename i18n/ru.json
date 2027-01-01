@@ -151,7 +151,7 @@
   "pubs.stefan1999.summary": "Магистерская диссертация по прикладной математике в Universidade Estadual de Campinas (UNICAMP) — IMECC, научный руководитель проф. д-р Жозе Луис Болдрини (Prof. Dr. José Luiz Boldrini), при поддержке CAPES. Доступен полнотекстовый PDF/A с OCR (76 стр.); официальная запись хранится в институциональном репозитории Unicamp.",
   "about.t1.dissertationLink": "Магистерская диссертация (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "Открыть запись",
-  "pubs.phd2003.summary": "Докторская диссертация по прикладной математике (IMECC / UNICAMP). Доступ к полному тексту зависит от доступности репозитория/LibDigi Unicamp (печатный экземпляр сохранён, локальной оцифровки нет).",
+  "pubs.phd2003.summary": "Докторская диссертация по прикладной математике в Universidade Estadual de Campinas (UNICAMP) — IMECC, научный руководитель проф. д-р Вилсон Кастро Феррейра Жуниор (Prof. Dr. Wilson Castro Ferreira Júnior), соруководитель проф. д-р Юрий Димитров Божков (Prof. Dr. Yuri Dimitrov Bozhkov), при финансовой поддержке CAPES, DMA/IMECC и NIH (USA). Полнотекстовый PDF с возможностью поиска (101 с. / 115 страниц в файле) доступен непосредственно здесь; официальная запись открытого доступа хранится в институциональном репозитории Unicamp.",
   "pubs.filter.communication": "Сообщения и архив",
   "pubs.status.communication": "Расширенный тезис / Сообщение",
   "pubs.date.pendingConfirmation": "Год/событие уточняются",
@@ -178,5 +178,10 @@
   "software.retrat.archivedDate": "Декабрь 2026",
   "software.retrat.archivedCredits": "Автор: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Благодарности: Alex Carlucci Rezende (DM-UFSCar) и авторам P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
   "software.retrat.openP4": "Открыть P4 v9.2.2",
-  "software.retrat.openArchived": "Открыть Retrat (архив)"
+  "software.retrat.openArchived": "Открыть Retrat (архив)",
+  "pubs.downloadUnicamp": "Скачать (Репозиторий Unicamp)",
+  "pubs.phd2003.kw1": "Биоматематика",
+  "pubs.phd2003.kw2": "Уравнения в частных производных",
+  "pubs.phd2003.kw3": "Экология",
+  "about.t1.thesisLink": "Докторская диссертация (2003): Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos (PDF)"
 }

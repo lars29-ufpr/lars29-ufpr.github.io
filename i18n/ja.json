@@ -151,7 +151,7 @@
   "pubs.stefan1999.summary": "カンピーナス州立大学（UNICAMP）IMECC 応用数学専攻 修士論文（指導教員：Prof. Dr. José Luiz Boldrini、CAPES 助成）。検索可能な PDF/A 全文（76頁）を本リポジトリから直接閲覧でき、公式記録は Unicamp 機関リポジトリに収録されています。",
   "about.t1.dissertationLink": "修士論文（1999）：Problema de Stefan de uma fase: o caso unidimensional（PDF）",
   "pubs.openReference": "参照ページを見る",
-  "pubs.phd2003.summary": "応用数学博士論文（IMECC / UNICAMP）。全文の閲覧は Unicamp リポジトリ / LibDigi の稼働状況に依存します（冊子体は保存済み、ローカルでの電子化なし）。",
+  "pubs.phd2003.summary": "カンピーナス州立大学（UNICAMP）IMECC 応用数学博士論文。指導教員：Prof. Dr. Wilson Castro Ferreira Júnior、副指導教員：Prof. Dr. Yuri Dimitrov Bozhkov（CAPES、DMA/IMECC、NIH (USA) 助成）。検索可能な全文 PDF（本文 101 頁／ファイル 115 頁）を本リポジトリで直接公開しており、Unicamp 機関リポジトリにもオープンアクセスの公式記録が収録されています。",
   "pubs.filter.communication": "研究ノート・アーカイブ",
   "pubs.status.communication": "拡張アブストラクト・研究ノート",
   "pubs.date.pendingConfirmation": "年・会議確認中",
@@ -178,5 +178,10 @@
   "software.retrat.archivedDate": "2026年12月",
   "software.retrat.archivedCredits": "作者: Luiz Antonio Ribeiro de Santana (DMAT — UFPR)。謝辞: Alex Carlucci Rezende (DM-UFSCar) および P4 の開発者 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa)。",
   "software.retrat.openP4": "P4 v9.2.2 を開く",
-  "software.retrat.openArchived": "Retrat を開く（アーカイブ）"
+  "software.retrat.openArchived": "Retrat を開く（アーカイブ）",
+  "pubs.downloadUnicamp": "ダウンロード（Unicamp リポジトリ）",
+  "pubs.phd2003.kw1": "数理生物学",
+  "pubs.phd2003.kw2": "偏微分方程式",
+  "pubs.phd2003.kw3": "生態学",
+  "about.t1.thesisLink": "博士論文（2003）：Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos（PDF）"
 }

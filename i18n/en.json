@@ -151,7 +151,7 @@
   "pubs.stefan1999.summary": "M.S. dissertation in Applied Mathematics at Universidade Estadual de Campinas (UNICAMP) — IMECC, advised by Prof. Dr. José Luiz Boldrini, with CAPES funding. Searchable PDF/A (76 pages) available directly in this repository, with the official record archived in the Unicamp Institutional Repository.",
   "about.t1.dissertationLink": "Master's Dissertation (1999): Problema de Stefan de uma fase: o caso unidimensional (PDF)",
   "pubs.openReference": "View Reference",
-  "pubs.phd2003.summary": "Ph.D. thesis in Applied Mathematics (IMECC / UNICAMP). Full-text access is subject to the availability of Unicamp's repository/LibDigi (physical copy preserved, with no local digitization).",
+  "pubs.phd2003.summary": "Ph.D. thesis in Applied Mathematics at Universidade Estadual de Campinas (UNICAMP) — IMECC, advised by Prof. Dr. Wilson Castro Ferreira Júnior and co-advised by Prof. Dr. Yuri Dimitrov Bozhkov, with financial support from CAPES, DMA/IMECC, and NIH (USA). Searchable full-text PDF (101 numbered pages; 115 pages in file) available directly in this repository, with open-access official record in the Unicamp Institutional Repository.",
   "pubs.filter.communication": "Communications & Archive",
   "pubs.status.communication": "Extended Abstract / Communication",
   "pubs.date.pendingConfirmation": "Year/venue pending",
@@ -178,5 +178,10 @@
   "software.retrat.archivedDate": "December 2026",
   "software.retrat.archivedCredits": "Author: Luiz Antonio Ribeiro de Santana (DMAT — UFPR). Acknowledgments to Alex Carlucci Rezende (DM-UFSCar) and the authors of P4 (J.C. Artés, P. De Maesschalck, F. Dumortier, C. Herssens, J. Llibre, O. Saleta, J. Torregrosa).",
   "software.retrat.openP4": "Open P4 v9.2.2",
-  "software.retrat.openArchived": "Open Retrat (archived)"
+  "software.retrat.openArchived": "Open Retrat (archived)",
+  "pubs.downloadUnicamp": "Download (Unicamp Repository)",
+  "pubs.phd2003.kw1": "Biomathematics",
+  "pubs.phd2003.kw2": "Partial differential equations",
+  "pubs.phd2003.kw3": "Ecology",
+  "about.t1.thesisLink": "Ph.D. Thesis (2003): Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos (PDF)"
 }
