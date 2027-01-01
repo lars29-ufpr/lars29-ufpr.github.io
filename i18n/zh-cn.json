@@ -186,5 +186,11 @@
   "about.t1.thesisLink": "博士学位论文（2003）：Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos（PDF）",
   "pubs.openUnicampRepo": "Unicamp 机构知识库",
   "pubs.stefan1999.kw1": "偏微分方程",
-  "pubs.stefan1999.kw2": "抛物型微分方程"
+  "pubs.stefan1999.kw2": "抛物型微分方程",
+  "pubs.status.proceedings": "书章 / 会议论文集",
+  "pubs.openGoogleBooks": "Google 图书",
+  "pubs.abntLabel": "ABNT 参考文献格式",
+  "pubs.copyAbnt": "复制 ABNT",
+  "pubs.biomat2004.affiliation": "Departamento de Matemática, Setor de Ciências Exatas, UFPR",
+  "pubs.biomat2004.note": "存档说明：此 PDF 为经 OCR 处理（ocrmypdf）的扫描版，仅用于学术交流与文献存证，充分尊重出版方 E-papers Serviços Editoriais Ltda. 的版权。"
 }

@@ -186,5 +186,11 @@
   "about.t1.thesisLink": "Ph.D. Thesis (2003): Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos (PDF)",
   "pubs.openUnicampRepo": "Unicamp Repository",
   "pubs.stefan1999.kw1": "Partial differential equations",
-  "pubs.stefan1999.kw2": "Parabolic differential equations"
+  "pubs.stefan1999.kw2": "Parabolic differential equations",
+  "pubs.status.proceedings": "Book Chapter / Proceedings",
+  "pubs.openGoogleBooks": "Google Books",
+  "pubs.abntLabel": "ABNT Reference",
+  "pubs.copyAbnt": "Copy ABNT",
+  "pubs.biomat2004.affiliation": "Departamento de Matemática, Setor de Ciências Exatas, UFPR",
+  "pubs.biomat2004.note": "Archive note: this PDF is an OCR-processed scan (ocrmypdf) preserved solely for academic and documentary purposes, respecting the copyright of E-papers Serviços Editoriais Ltda."
 }

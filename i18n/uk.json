@@ -186,5 +186,11 @@
   "about.t1.thesisLink": "Докторська дисертація (2003): Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos (PDF)",
   "pubs.openUnicampRepo": "Репозиторій Unicamp",
   "pubs.stefan1999.kw1": "Рівняння в частинних похідних",
-  "pubs.stefan1999.kw2": "Параболічні диференціальні рівняння"
+  "pubs.stefan1999.kw2": "Параболічні диференціальні рівняння",
+  "pubs.status.proceedings": "Розділ / Праці конференції",
+  "pubs.openGoogleBooks": "Google Книги",
+  "pubs.abntLabel": "Посилання ABNT",
+  "pubs.copyAbnt": "Копіювати ABNT",
+  "pubs.biomat2004.affiliation": "Departamento de Matemática, Setor de Ciências Exatas, UFPR",
+  "pubs.biomat2004.note": "Примітка архіву: цей PDF є сканом із розпізнаванням тексту OCR (ocrmypdf), збереженим виключно для академічних і документальних цілей із дотриманням авторських прав видавництва E-papers Serviços Editoriais Ltda."
 }

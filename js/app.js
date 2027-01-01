@@ -297,7 +297,24 @@ function renderPublications() {
 
       const doiHtml = pub.doi
         ? `<a class="pub-doi" href="${escapeHtml(pub.doiUrl || `https://doi.org/${pub.doi}`)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(pub.doi)}</a>`
-        : (dateText ? `<span class="pub-date">${escapeHtml(dateText)}</span>` : '');
+        : pub.isbn
+          ? `<span class="pub-isbn">ISBN: ${escapeHtml(pub.isbn)}</span>`
+          : (dateText ? `<span class="pub-date">${escapeHtml(dateText)}</span>` : '');
+
+      const abntHtml = pub.abnt
+        ? `
+          <div class="pub-abnt">
+            <div class="pub-abnt-head">
+              <span class="pub-abnt-label">${escapeHtml(i18n.t('pubs.abntLabel'))}</span>
+              <button type="button" class="btn btn-ghost btn-xs" data-copy-abnt="${escapeHtml(pub.id)}">
+                ${getSvgIcon('copy')}
+                <span>${escapeHtml(i18n.t('pubs.copyAbnt'))}</span>
+              </button>
+            </div>
+            <p class="pub-abnt-text">${escapeHtml(pub.abnt)}</p>
+          </div>
+        `
+        : '';
 
       const isPdfLink = typeof pub.url === 'string' && /\.pdf($|\?)/i.test(pub.url.trim());
       const openLabel = i18n.t(pub.openLabelKey || (isPdfLink ? 'pubs.openPdf' : 'pubs.openArticle'));
@@ -314,7 +331,7 @@ function renderPublications() {
       const bibId = `bib-${pub.id}`;
 
       return `
-        <article class="pub-card${summaryText || affiliationText || noteText ? '' : ' pub-card-compact'}">
+        <article id="pub-${escapeHtml(pub.id)}" class="pub-card${summaryText || affiliationText || noteText || pub.abnt ? '' : ' pub-card-compact'}">
           <div class="pub-meta">
             <span class="pub-badge ${badgeClass}">${escapeHtml(statusText)}</span>
             ${venueLine ? `<span class="pub-venue">${escapeHtml(venueLine)}</span>` : ''}
@@ -325,6 +342,7 @@ function renderPublications() {
           ${affiliationText ? `<p class="pub-affiliation">${escapeHtml(affiliationText)}</p>` : ''}
           ${summaryText ? `<p class="pub-summary">${escapeHtml(summaryText)}</p>` : ''}
           ${keywordsHtml}
+          ${abntHtml}
           ${noteText ? `<p class="pub-note">${escapeHtml(noteText)}</p>` : ''}
           <div class="pub-footer">
             <div>${doiHtml}</div>
@@ -345,6 +363,22 @@ function renderPublications() {
       `;
     })
     .join('');
+
+  list.querySelectorAll('[data-copy-abnt]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const id = btn.getAttribute('data-copy-abnt');
+      const pub = state.publications.find((p) => p.id === id);
+      if (!pub || !pub.abnt) return;
+      await copyText(pub.abnt);
+      btn.classList.add('btn-copied');
+      btn.innerHTML = `${getSvgIcon('check')} <span>${escapeHtml(i18n.t('pubs.copiedBib'))}</span>`;
+      clearTimeout(btn._resetTimer);
+      btn._resetTimer = setTimeout(() => {
+        btn.classList.remove('btn-copied');
+        btn.innerHTML = `${getSvgIcon('copy')} <span>${escapeHtml(i18n.t('pubs.copyAbnt'))}</span>`;
+      }, 2000);
+    });
+  });
 
   list.querySelectorAll('[data-copy-bib]').forEach((btn) => {
     btn.addEventListener('click', async () => {

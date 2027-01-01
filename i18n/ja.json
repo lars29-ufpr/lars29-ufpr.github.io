@@ -186,5 +186,11 @@
   "about.t1.thesisLink": "博士論文（2003）：Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos（PDF）",
   "pubs.openUnicampRepo": "Unicamp リポジトリ",
   "pubs.stefan1999.kw1": "偏微分方程式",
-  "pubs.stefan1999.kw2": "放物型微分方程式"
+  "pubs.stefan1999.kw2": "放物型微分方程式",
+  "pubs.status.proceedings": "書籍章 / 予稿集論文",
+  "pubs.openGoogleBooks": "Google ブックス",
+  "pubs.abntLabel": "ABNT 形式の引用",
+  "pubs.copyAbnt": "ABNT をコピー",
+  "pubs.biomat2004.affiliation": "Departamento de Matemática, Setor de Ciências Exatas, UFPR",
+  "pubs.biomat2004.note": "アーカイブ注記：本 PDF は学術および記録証明の目的のみで保存された OCR 処理済み（ocrmypdf）スキャン版であり、出版社 E-papers Serviços Editoriais Ltda. の著作権を尊重しています。"
 }

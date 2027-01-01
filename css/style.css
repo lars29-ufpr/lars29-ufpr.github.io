@@ -1019,6 +1019,51 @@ select {
   padding: 2px 8px;
 }
 
+.pub-abnt {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(6, 9, 16, 0.72);
+  border: 1px solid var(--border-hairline);
+}
+
+.pub-abnt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.pub-abnt-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+}
+
+.pub-abnt-text {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.btn-xs {
+  padding: 3px 8px;
+  font-size: 0.72rem;
+  gap: 5px;
+  border-radius: 6px;
+}
+
+.btn-xs svg {
+  width: 12px;
+  height: 12px;
+}
+
 .pub-note {
   margin: 0 0 16px;
   padding-left: 10px;
@@ -1048,6 +1093,12 @@ select {
 
 .pub-doi:hover {
   text-decoration: underline;
+}
+
+.pub-isbn {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
 }
 
 .pub-actions {

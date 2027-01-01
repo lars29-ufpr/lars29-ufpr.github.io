@@ -156,6 +156,27 @@
       "bibtex": "@article{SantanaBozhkovFerreira2005,\n  author  = {Ribeiro de Santana, Luiz Antonio and Bozhkov, Yuri Dimitrov and Ferreira, Jr., Wilson Castro},\n  title   = {Multiscale methods and survival criteria for diffusive species in striped patterns},\n  journal = {Applied Mathematics Research eXpress},\n  year    = {2005},\n  month   = jan,\n  volume  = {2005},\n  number  = {2},\n  pages   = {11--37},\n  issn    = {1687-1200},\n  doi     = {10.1155/AMRX.2005.11},\n  url     = {https://academic.oup.com/amrx/article/2005/2/11/241271},\n  eprint  = {https://academic.oup.com/amrx/article-pdf/2005/2/11/6920281/2005-2-11.pdf}\n}"
     },
     {
+      "id": "biomat-2004-santana-allocation",
+      "type": "article",
+      "year": 2005,
+      "date": "2005",
+      "statusKey": "pubs.status.proceedings",
+      "venue": "Proceedings of the Fourth Brazilian Symposium on Mathematical and Computational Biology / First International Symposium on Mathematical and Computational Biology — Volume II",
+      "details": "Ed. Rubem Mondaini · E-papers Serviços Editoriais Ltda. · Rio de Janeiro · pp. 28–56 · BIOMAT 2004",
+      "title": "A Theoretical Approach on the Allocation of Limited Resources",
+      "authors": "Luiz Antonio Ribeiro de Santana",
+      "affiliationKey": "pubs.biomat2004.affiliation",
+      "isbn": "85-7650-027-2",
+      "doi": "",
+      "url": "docs/biomat2004_santana.pdf",
+      "openLabelKey": "pubs.openPdf",
+      "secondaryUrl": "https://books.google.com.br/books?id=v6rhj6SoXPgC&pg=PA28",
+      "secondaryOpenLabelKey": "pubs.openGoogleBooks",
+      "abnt": "SANTANA, Luiz Antonio Ribeiro de. A Theoretical Approach on the Allocation of Limited Resources. In: MONDAINI, Rubem (ed.). Proceedings of the Fourth Brazilian Symposium on Mathematical and Computational Biology / First International Symposium on Mathematical and Computational Biology. Rio de Janeiro: E-papers Serviços Editoriais Ltda., 2005. v. 2, p. 28-56. ISBN 85-7650-027-2. Disponível em: https://books.google.com.br/books?id=v6rhj6SoXPgC&pg=PA28.",
+      "noteKey": "pubs.biomat2004.note",
+      "bibtex": "@incollection{santana2005theoretical,\n  author    = {Santana, Luiz Antonio Ribeiro de},\n  title     = {A Theoretical Approach on the Allocation of Limited Resources},\n  booktitle = {Proceedings of the Fourth Brazilian Symposium on Mathematical and Computational Biology / First International Symposium on Mathematical and Computational Biology},\n  volume    = {II},\n  editor    = {Mondaini, Rubem},\n  publisher = {E-papers Serviços Editoriais Ltda.},\n  address   = {Rio de Janeiro},\n  year      = {2005},\n  pages     = {28--56},\n  isbn      = {85-7650-027-2},\n  url       = {https://books.google.com.br/books?id=v6rhj6SoXPgC&pg=PA28}\n}"
+    },
+    {
       "id": "aaa-2004-species-survival-eigenvalues",
       "type": "article",
       "year": 2004,

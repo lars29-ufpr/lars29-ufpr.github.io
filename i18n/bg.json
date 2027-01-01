@@ -186,5 +186,11 @@
   "about.t1.thesisLink": "Докторска дисертация (2003): Algumas considerações teóricas sobre a persistência de espécies em meios heterogêneos (PDF)",
   "pubs.openUnicampRepo": "Репозиториум Unicamp",
   "pubs.stefan1999.kw1": "Частни диференциални уравнения",
-  "pubs.stefan1999.kw2": "Параболични диференциални уравнения"
+  "pubs.stefan1999.kw2": "Параболични диференциални уравнения",
+  "pubs.status.proceedings": "Глава / Сборник доклади",
+  "pubs.openGoogleBooks": "Google Книги",
+  "pubs.abntLabel": "Цитиране (ABNT)",
+  "pubs.copyAbnt": "Копирай ABNT",
+  "pubs.biomat2004.affiliation": "Departamento de Matemática, Setor de Ciências Exatas, UFPR",
+  "pubs.biomat2004.note": "Архивна бележка: този PDF е сканирано копие с OCR (ocrmypdf), съхранявано единствено за академични и документални цели при спазване на авторските права на издателство E-papers Serviços Editoriais Ltda."
 }
